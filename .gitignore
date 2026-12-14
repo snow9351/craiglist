@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment / secrets
+.env
+.env.*
+app-pwd.txt
+
+# Encrypted bundle (rebuild with protect.py — don't commit)
+scraper.enc
+
+# Database & scraped data
+leads.db
+outreach.db
+
+# Exports
+output/
+logs/
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

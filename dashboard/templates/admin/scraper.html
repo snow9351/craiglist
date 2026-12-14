@@ -1,0 +1,216 @@
+{% extends "base.html" %}
+{% block title %}Scraper Control{% endblock %}
+{% block breadcrumb %}Admin / Scraper{% endblock %}
+
+{% block content %}
+<div class="page-header d-flex align-items-center justify-content-between">
+  <div>
+    <h1><i class="bi bi-play-circle-fill text-primary me-2"></i>Scraper Control</h1>
+    <p>Select states and categories, then start the scraper.</p>
+  </div>
+  <div id="status-badge">
+    {% if running %}
+      <span class="badge bg-success fs-6 px-3 py-2"><i class="bi bi-circle-fill me-1"></i>Running</span>
+    {% else %}
+      <span class="badge bg-secondary fs-6 px-3 py-2"><i class="bi bi-circle me-1"></i>Idle</span>
+    {% endif %}
+  </div>
+</div>
+
+<div class="row g-4">
+
+  <!-- Left: Config form -->
+  <div class="col-lg-6">
+    <div class="card border-0 shadow-sm">
+      <div class="card-body p-4">
+        <form id="scraper-form">
+
+          <!-- States -->
+          <div class="mb-4">
+            <div class="d-flex align-items-center justify-content-between mb-2">
+              <label class="fw-semibold">States</label>
+              <div class="d-flex gap-2">
+                <button type="button" class="btn btn-sm btn-outline-primary" onclick="toggleAll('state',true)">All</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary" onclick="toggleAll('state',false)">None</button>
+              </div>
+            </div>
+            <div class="border rounded p-3" style="max-height:280px;overflow-y:auto;background:#f8fafc;">
+              <div class="row row-cols-3 g-1">
+                {% for s in states %}
+                <div class="col">
+                  <div class="form-check">
+                    <input class="form-check-input state-cb" type="checkbox" name="states" value="{{ s }}" id="st_{{ loop.index }}">
+                    <label class="form-check-label small" for="st_{{ loop.index }}">{{ s }}</label>
+                  </div>
+                </div>
+                {% endfor %}
+              </div>
+            </div>
+          </div>
+
+          <!-- Categories -->
+          <div class="mb-4">
+            <div class="d-flex align-items-center justify-content-between mb-2">
+              <label class="fw-semibold">Categories</label>
+              <div class="d-flex gap-2">
+                <button type="button" class="btn btn-sm btn-outline-primary" onclick="toggleAll('cat',true)">All</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary" onclick="toggleAll('cat',false)">None</button>
+              </div>
+            </div>
+            <div class="border rounded p-3" style="background:#f8fafc;">
+              <div class="row row-cols-2 g-1">
+                {% for c in categories %}
+                <div class="col">
+                  <div class="form-check">
+                    <input class="form-check-input cat-cb" type="checkbox" name="categories" value="{{ c }}" id="cat_{{ loop.index }}" checked>
+                    <label class="form-check-label small" for="cat_{{ loop.index }}">{{ c }}</label>
+                  </div>
+                </div>
+                {% endfor %}
+              </div>
+            </div>
+          </div>
+
+          <!-- Password (only needed if main.py was deleted and using scraper.enc) -->
+          <div class="mb-4">
+            <label class="fw-semibold mb-1 d-block">Scraper Password <span class="text-muted fw-normal">(leave blank if using main.py directly)</span></label>
+            <input type="password" id="scraper-password" class="form-control" placeholder="Password for scraper.enc" autocomplete="off">
+          </div>
+
+          <!-- Buttons -->
+          <div class="d-flex gap-2">
+            <button type="submit" id="btn-start" class="btn btn-primary px-4" {% if running %}disabled{% endif %}>
+              <i class="bi bi-play-fill me-1"></i> Start Scraping
+            </button>
+            <button type="button" id="btn-stop" class="btn btn-danger px-4" {% if not running %}disabled{% endif %}>
+              <i class="bi bi-stop-fill me-1"></i> Stop
+            </button>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right: Live log -->
+  <div class="col-lg-6">
+    <div class="card border-0 shadow-sm h-100">
+      <div class="card-header bg-white border-bottom d-flex align-items-center justify-content-between py-3 px-4">
+        <span class="fw-semibold">Live Output</span>
+        <button class="btn btn-sm btn-outline-secondary" onclick="clearLog()">Clear</button>
+      </div>
+      <div class="card-body p-0">
+        <pre id="log-box" style="height:420px;overflow-y:auto;background:#0f172a;color:#94a3b8;
+             font-size:.78rem;margin:0;padding:14px;border-radius:0 0 8px 8px;white-space:pre-wrap;"></pre>
+      </div>
+    </div>
+  </div>
+
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+let logOffset = 0;
+let pollTimer = null;
+
+function toggleAll(cls, check) {
+  document.querySelectorAll('.' + cls + '-cb').forEach(cb => cb.checked = check);
+}
+
+function setRunning(running) {
+  document.getElementById('btn-start').disabled = running;
+  document.getElementById('btn-stop').disabled  = !running;
+  const badge = document.getElementById('status-badge');
+  badge.innerHTML = running
+    ? '<span class="badge bg-success fs-6 px-3 py-2"><i class="bi bi-circle-fill me-1"></i>Running</span>'
+    : '<span class="badge bg-secondary fs-6 px-3 py-2"><i class="bi bi-circle me-1"></i>Idle</span>';
+}
+
+function appendLog(lines) {
+  const box = document.getElementById('log-box');
+  lines.forEach(l => { box.textContent += l; });
+  box.scrollTop = box.scrollHeight;
+}
+
+function clearLog() {
+  document.getElementById('log-box').textContent = '';
+  logOffset = 0;
+}
+
+function pollLog() {
+  fetch('/admin/scraper/log?offset=' + logOffset)
+    .then(r => r.json())
+    .then(d => {
+      if (d.lines.length) appendLog(d.lines);
+      logOffset = d.new_offset;
+    });
+}
+
+function pollStatus() {
+  fetch('/admin/scraper/status')
+    .then(r => r.json())
+    .then(d => {
+      setRunning(d.running);
+      if (!d.running && pollTimer) {
+        // Final log flush then stop polling
+        pollLog();
+      }
+    });
+}
+
+function startPolling() {
+  if (pollTimer) return;
+  pollTimer = setInterval(() => { pollLog(); pollStatus(); }, 2000);
+}
+
+function stopPolling() {
+  if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
+}
+
+// Form submit → start scraper
+document.getElementById('scraper-form').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const form = e.target;
+  const data = new FormData(form);
+  const pw = document.getElementById('scraper-password').value;
+  if (pw) data.append('password', pw);
+
+  const states = [...form.querySelectorAll('.state-cb:checked')].map(cb => cb.value);
+  const cats   = [...form.querySelectorAll('.cat-cb:checked')].map(cb => cb.value);
+  if (!states.length) { alert('Select at least one state.'); return; }
+  if (!cats.length)   { alert('Select at least one category.'); return; }
+
+  clearLog();
+
+  fetch('/admin/scraper/start', { method:'POST', body: data })
+    .then(r => r.json())
+    .then(d => {
+      if (d.ok) {
+        setRunning(true);
+        appendLog([`Started (PID ${d.pid})\n`]);
+        startPolling();
+      } else {
+        alert(d.msg || 'Could not start.');
+      }
+    });
+});
+
+// Stop button
+document.getElementById('btn-stop').addEventListener('click', function() {
+  fetch('/admin/scraper/stop', { method:'POST' })
+    .then(r => r.json())
+    .then(() => {
+      appendLog(['\n[Stopped by user]\n']);
+      setRunning(false);
+      stopPolling();
+      pollLog(); // flush remaining
+    });
+});
+
+// Auto-start polling if already running on page load
+{% if running %}
+startPolling();
+{% endif %}
+</script>
+{% endblock %}

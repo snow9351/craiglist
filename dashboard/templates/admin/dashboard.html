@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+{% block title %}Admin Dashboard{% endblock %}
+{% block breadcrumb %}Dashboard{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1>Dashboard</h1>
+  <p>Overview of all leads and groups</p>
+</div>
+
+<!-- Stat cards -->
+<div class="row g-3 mb-4">
+  <div class="col-sm-6 col-lg-3">
+    <div class="stat-card">
+      <div class="value text-primary">{{ stats.total_leads }}</div>
+      <div class="label"><i class="bi bi-people me-1"></i>Total Leads</div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3">
+    <div class="stat-card">
+      <div class="value text-success">{{ stats.with_phone }}</div>
+      <div class="label"><i class="bi bi-telephone me-1"></i>With Phone</div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3">
+    <div class="stat-card">
+      <div class="value text-info">{{ stats.with_email }}</div>
+      <div class="label"><i class="bi bi-envelope me-1"></i>With Email</div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3">
+    <div class="stat-card">
+      <div class="value text-warning">{{ stats.unassigned }}</div>
+      <div class="label"><i class="bi bi-inbox me-1"></i>Unassigned</div>
+    </div>
+  </div>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-sm-4">
+    <div class="stat-card">
+      <div class="value">{{ stats.assigned }}</div>
+      <div class="label"><i class="bi bi-check2-square me-1"></i>Assigned to Groups</div>
+    </div>
+  </div>
+  <div class="col-sm-4">
+    <div class="stat-card">
+      <div class="value text-success">{{ stats.success }}</div>
+      <div class="label"><i class="bi bi-trophy me-1"></i>Successful Contacts</div>
+    </div>
+  </div>
+  <div class="col-sm-4">
+    <div class="stat-card">
+      <div class="value">{{ stats.teams }}</div>
+      <div class="label"><i class="bi bi-collection me-1"></i>Groups · {{ stats.members }} Members</div>
+    </div>
+  </div>
+</div>
+
+<!-- Groups summary -->
+{% if groups %}
+<div class="page-header mt-4">
+  <h1>Groups</h1>
+</div>
+<div class="table-card">
+  <table class="table table-hover mb-0">
+    <thead>
+      <tr>
+        <th>Group</th>
+        <th>Members</th>
+        <th>Assigned</th>
+        <th>Contacted</th>
+        <th>Success</th>
+        <th>Rate</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for g in groups %}
+      <tr>
+        <td class="fw-semibold">{{ g.name }}</td>
+        <td>{{ g.member_count }}</td>
+        <td>{{ g.lead_count }} / {{ g.max_leads }}</td>
+        <td>{{ g.contacted_count }}</td>
+        <td><span class="badge bg-success">{{ g.success_count }}</span></td>
+        <td>
+          {% if g.lead_count > 0 %}
+            <div class="progress" style="width:80px;height:8px;">
+              <div class="progress-bar bg-success"
+                   style="width:{{ (g.success_count / g.lead_count * 100)|int }}%"></div>
+            </div>
+          {% else %}-{% endif %}
+        </td>
+        <td><a href="{{ url_for('admin_group_detail', team_id=g.id) }}" class="btn btn-sm btn-outline-primary">View</a></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endif %}
+
+<div class="mt-3 d-flex gap-2">
+  <a href="{{ url_for('admin_leads') }}" class="btn btn-primary">
+    <i class="bi bi-funnel me-1"></i>Browse & Assign Leads
+  </a>
+  <a href="{{ url_for('admin_groups') }}" class="btn btn-outline-secondary">
+    <i class="bi bi-collection me-1"></i>Manage Groups
+  </a>
+</div>
+{% endblock %}

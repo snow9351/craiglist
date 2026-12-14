@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+{% block title %}My Leads — {{ team.name }}{% endblock %}
+{% block breadcrumb %}{{ team.name }}{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1>My Leads</h1>
+  <p>Group: <strong>{{ team.name }}</strong></p>
+</div>
+
+<!-- Stats -->
+<div class="row g-3 mb-4">
+  {% for label, val, color in [
+    ('Total', stats.total, 'primary'),
+    ('New', stats.new_count, 'secondary'),
+    ('Contacted', stats.contacted_count, 'info'),
+    ('Discussing', stats.discussing_count, 'warning'),
+    ('Failed', stats.failed_count, 'danger'),
+    ('Success', stats.success_count, 'success')
+  ] %}
+  <div class="col-4 col-md-2">
+    <div class="stat-card text-center">
+      <div class="value text-{{ color }}">{{ val }}</div>
+      <div class="label">{{ label }}</div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+<!-- Leads table -->
+<div class="table-card">
+  <table class="table table-hover mb-0">
+    <thead>
+      <tr>
+        <th>Business</th>
+        <th>Phone</th>
+        <th>Email</th>
+        <th>City, State</th>
+        <th>Category</th>
+        <th style="width:160px;">Status</th>
+        <th>Notes</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for l in leads %}
+      <tr id="row-{{ l.id }}">
+        <td class="fw-semibold small">{{ l.business_name[:45] }}</td>
+        <td class="small">
+          {% if l.phone %}
+            <a href="tel:{{ l.phone }}" class="text-decoration-none">📞 {{ l.phone }}</a>
+          {% else %}<span class="text-muted">—</span>{% endif %}
+        </td>
+        <td class="small">
+          {% if l.email %}
+            <a href="mailto:{{ l.email }}" class="text-decoration-none">✉️ {{ l.email[:28] }}</a>
+          {% else %}<span class="text-muted">—</span>{% endif %}
+        </td>
+        <td class="small text-muted">{{ l.city }}, {{ l.state }}</td>
+        <td><span class="badge bg-light text-dark">{{ l.category }}</span></td>
+        <td>
+          <select class="form-select form-select-sm status-select"
+                  data-lead="{{ l.id }}"
+                  style="border-color:{% if l.status=='success' %}#16a34a{% elif l.status=='failed' %}#dc2626{% elif l.status=='discussing' %}#d97706{% elif l.status=='contacted' %}#2563eb{% else %}#cbd5e1{% endif %};">
+            {% for s in ['new','contacted','discussing','failed','success'] %}
+            <option value="{{ s }}" {% if (l.status or 'new')==s %}selected{% endif %}>
+              {% if s=='new' %}🔵 New
+              {% elif s=='contacted' %}📞 Contacted
+              {% elif s=='discussing' %}💬 Discussing
+              {% elif s=='failed' %}❌ Failed
+              {% elif s=='success' %}✅ Success
+              {% endif %}
+            </option>
+            {% endfor %}
+          </select>
+        </td>
+        <td>
+          <input type="text" class="form-control form-control-sm notes-input"
+                 data-lead="{{ l.id }}"
+                 value="{{ l.notes or '' }}" placeholder="Notes…" style="font-size:.8rem;">
+        </td>
+        <td>
+          <button class="btn btn-sm btn-outline-primary save-btn" data-lead="{{ l.id }}">Save</button>
+        </td>
+      </tr>
+      {% else %}
+      <tr><td colspan="8" class="text-center text-muted py-5">
+        No leads assigned yet. The admin will assign leads to your group.
+      </td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.querySelectorAll('.save-btn').forEach(btn => {
+  btn.addEventListener('click', function() {
+    const id     = this.dataset.lead;
+    const status = document.querySelector(`.status-select[data-lead="${id}"]`).value;
+    const notes  = document.querySelector(`.notes-input[data-lead="${id}"]`).value;
+
+    const form = document.createElement('form');
+    form.method = 'POST';
+    form.action = `/leads/${id}/status`;
+    [['status', status], ['notes', notes]].forEach(([k,v]) => {
+      const inp = document.createElement('input');
+      inp.type = 'hidden'; inp.name = k; inp.value = v;
+      form.appendChild(inp);
+    });
+    document.body.appendChild(form);
+    form.submit();
+  });
+});
+
+// Update select border color on change
+document.querySelectorAll('.status-select').forEach(sel => {
+  sel.addEventListener('change', function() {
+    const colors = {new:'#cbd5e1', contacted:'#2563eb', discussing:'#d97706', failed:'#dc2626', success:'#16a34a'};
+    this.style.borderColor = colors[this.value] || '#cbd5e1';
+  });
+});
+</script>
+{% endblock %}

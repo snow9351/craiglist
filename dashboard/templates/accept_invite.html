@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Accept Invite{% endblock %}
+{% block content %}
+<div style="width:400px;">
+  <div class="text-center mb-4">
+    <div style="font-size:2.5rem;">✉️</div>
+    <h4 class="fw-bold mt-2">You've been invited!</h4>
+    <p class="text-muted small">Set up your account for <strong>{{ invite.email }}</strong></p>
+  </div>
+  <div class="card border-0 shadow-sm">
+    <div class="card-body p-4">
+      <form method="POST">
+        <div class="mb-3">
+          <label class="form-label small fw-semibold">Your Name</label>
+          <input type="text" name="name" class="form-control" required autofocus>
+        </div>
+        <div class="mb-4">
+          <label class="form-label small fw-semibold">Create Password</label>
+          <input type="password" name="password" class="form-control" minlength="6" required>
+          <div class="form-text">At least 6 characters</div>
+        </div>
+        <button class="btn btn-primary w-100">Create Account</button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

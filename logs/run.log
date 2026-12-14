@@ -1,0 +1,1041 @@
+2026-12-14 08:14:34,078 [INFO] database: Database initialized at D:\winner\email marketing\craiglist\leads.db
+2026-12-14 08:14:34,083 [INFO] main.collect: START: Alabama / Birmingham / Cleaning Services
+2026-12-14 08:14:34,083 [INFO] sources:   [Alabama / Birmingham / Cleaning Services] page 1 (start=0)
+2026-12-14 08:15:05,865 [INFO] database: Database initialized at D:\winner\email marketing\craiglist\leads.db
+2026-12-14 08:15:05,870 [INFO] main.collect: START: Alabama / Birmingham / Cleaning Services
+2026-12-14 08:15:05,870 [INFO] sources:   [Alabama / Birmingham / Cleaning Services] page 1 (start=0)
+2026-12-14 08:15:07,827 [INFO] main.collect: DONE: Alabama / Birmingham / Cleaning Services — 0 new leads
+2026-12-14 08:15:10,833 [INFO] main.collect: START: Alabama / Birmingham / Landscaping
+2026-12-14 08:15:10,833 [INFO] sources:   [Alabama / Birmingham / Landscaping] page 1 (start=0)
+2026-12-14 08:15:11,120 [INFO] main.collect: DONE: Alabama / Birmingham / Landscaping — 0 new leads
+2026-12-14 08:15:14,125 [INFO] main.collect: START: Alabama / Birmingham / Plumbing
+2026-12-14 08:15:14,125 [INFO] sources:   [Alabama / Birmingham / Plumbing] page 1 (start=0)
+2026-12-14 08:15:14,418 [INFO] main.collect: DONE: Alabama / Birmingham / Plumbing — 0 new leads
+2026-12-14 08:15:17,423 [INFO] main.collect: START: Alabama / Birmingham / Roofing
+2026-12-14 08:15:17,423 [INFO] sources:   [Alabama / Birmingham / Roofing] page 1 (start=0)
+2026-12-14 08:15:17,728 [INFO] main.collect: DONE: Alabama / Birmingham / Roofing — 0 new leads
+2026-12-14 08:15:20,734 [INFO] main.collect: START: Alabama / Birmingham / Moving Services
+2026-12-14 08:15:20,734 [INFO] sources:   [Alabama / Birmingham / Moving Services] page 1 (start=0)
+2026-12-14 08:15:21,069 [INFO] main.collect: DONE: Alabama / Birmingham / Moving Services — 0 new leads
+2026-12-14 08:15:24,074 [INFO] main.collect: START: Alabama / Birmingham / Handyman Services
+2026-12-14 08:15:24,074 [INFO] sources:   [Alabama / Birmingham / Handyman Services] page 1 (start=0)
+2026-12-14 08:15:24,350 [INFO] main.collect: DONE: Alabama / Birmingham / Handyman Services — 0 new leads
+2026-12-14 08:15:27,356 [INFO] main.collect: START: Alabama / Birmingham / Painting Contractors
+2026-12-14 08:15:27,356 [INFO] sources:   [Alabama / Birmingham / Painting Contractors] page 1 (start=0)
+2026-12-14 08:15:27,660 [INFO] main.collect: DONE: Alabama / Birmingham / Painting Contractors — 0 new leads
+2026-12-14 08:15:30,665 [INFO] main.collect: START: Alabama / Birmingham / HVAC Services
+2026-12-14 08:15:30,665 [INFO] sources:   [Alabama / Birmingham / HVAC Services] page 1 (start=0)
+2026-12-14 08:15:30,961 [INFO] main.collect: DONE: Alabama / Birmingham / HVAC Services — 0 new leads
+2026-12-14 08:15:33,969 [INFO] main.collect: START: Alabama / Birmingham / Electrical Contractors
+2026-12-14 08:15:33,969 [INFO] sources:   [Alabama / Birmingham / Electrical Contractors] page 1 (start=0)
+2026-12-14 08:15:34,273 [INFO] main.collect: DONE: Alabama / Birmingham / Electrical Contractors — 0 new leads
+2026-12-14 08:15:37,278 [INFO] main.collect: START: Alabama / Birmingham / Pest Control
+2026-12-14 08:15:37,278 [INFO] sources:   [Alabama / Birmingham / Pest Control] page 1 (start=0)
+2026-12-14 08:15:37,552 [INFO] main.collect: DONE: Alabama / Birmingham / Pest Control — 0 new leads
+2026-12-14 08:15:40,558 [INFO] main.collect: START: Alabama / Birmingham / Flooring Services
+2026-12-14 08:15:40,558 [INFO] sources:   [Alabama / Birmingham / Flooring Services] page 1 (start=0)
+2026-12-14 08:15:40,853 [INFO] main.collect: DONE: Alabama / Birmingham / Flooring Services — 0 new leads
+2026-12-14 08:15:43,858 [INFO] main.collect: START: Alabama / Birmingham / Pressure Washing
+2026-12-14 08:15:43,858 [INFO] sources:   [Alabama / Birmingham / Pressure Washing] page 1 (start=0)
+2026-12-14 08:15:44,136 [INFO] main.collect: DONE: Alabama / Birmingham / Pressure Washing — 0 new leads
+2026-12-14 08:15:47,141 [INFO] main.collect: START: Alabama / Huntsville / Cleaning Services
+2026-12-14 08:15:47,141 [INFO] sources:   [Alabama / Huntsville / Cleaning Services] page 1 (start=0)
+2026-12-14 08:15:48,703 [INFO] main.collect: DONE: Alabama / Huntsville / Cleaning Services — 0 new leads
+2026-12-14 08:15:51,707 [INFO] main.collect: START: Alabama / Huntsville / Landscaping
+2026-12-14 08:15:51,707 [INFO] sources:   [Alabama / Huntsville / Landscaping] page 1 (start=0)
+2026-12-14 08:15:52,009 [INFO] main.collect: DONE: Alabama / Huntsville / Landscaping — 0 new leads
+2026-12-14 08:15:55,014 [INFO] main.collect: START: Alabama / Huntsville / Plumbing
+2026-12-14 08:15:55,015 [INFO] sources:   [Alabama / Huntsville / Plumbing] page 1 (start=0)
+2026-12-14 08:15:55,314 [INFO] main.collect: DONE: Alabama / Huntsville / Plumbing — 0 new leads
+2026-12-14 08:15:58,319 [INFO] main.collect: START: Alabama / Huntsville / Roofing
+2026-12-14 08:15:58,319 [INFO] sources:   [Alabama / Huntsville / Roofing] page 1 (start=0)
+2026-12-14 08:15:58,624 [INFO] main.collect: DONE: Alabama / Huntsville / Roofing — 0 new leads
+2026-12-14 08:16:01,630 [INFO] main.collect: START: Alabama / Huntsville / Moving Services
+2026-12-14 08:16:01,630 [INFO] sources:   [Alabama / Huntsville / Moving Services] page 1 (start=0)
+2026-12-14 08:16:01,992 [INFO] main.collect: DONE: Alabama / Huntsville / Moving Services — 0 new leads
+2026-12-14 08:16:04,998 [INFO] main.collect: START: Alabama / Huntsville / Handyman Services
+2026-12-14 08:16:04,998 [INFO] sources:   [Alabama / Huntsville / Handyman Services] page 1 (start=0)
+2026-12-14 08:16:05,270 [INFO] main.collect: DONE: Alabama / Huntsville / Handyman Services — 0 new leads
+2026-12-14 08:16:08,276 [INFO] main.collect: START: Alabama / Huntsville / Painting Contractors
+2026-12-14 08:16:08,276 [INFO] sources:   [Alabama / Huntsville / Painting Contractors] page 1 (start=0)
+2026-12-14 08:16:08,569 [INFO] main.collect: DONE: Alabama / Huntsville / Painting Contractors — 0 new leads
+2026-12-14 08:16:11,574 [INFO] main.collect: START: Alabama / Huntsville / HVAC Services
+2026-12-14 08:16:11,574 [INFO] sources:   [Alabama / Huntsville / HVAC Services] page 1 (start=0)
+2026-12-14 08:16:11,861 [INFO] main.collect: DONE: Alabama / Huntsville / HVAC Services — 0 new leads
+2026-12-14 08:16:14,866 [INFO] main.collect: START: Alabama / Huntsville / Electrical Contractors
+2026-12-14 08:16:14,867 [INFO] sources:   [Alabama / Huntsville / Electrical Contractors] page 1 (start=0)
+2026-12-14 08:16:15,175 [INFO] main.collect: DONE: Alabama / Huntsville / Electrical Contractors — 0 new leads
+2026-12-14 08:16:18,181 [INFO] main.collect: START: Alabama / Huntsville / Pest Control
+2026-12-14 08:16:18,181 [INFO] sources:   [Alabama / Huntsville / Pest Control] page 1 (start=0)
+2026-12-14 08:16:18,455 [INFO] main.collect: DONE: Alabama / Huntsville / Pest Control — 0 new leads
+2026-12-14 08:16:21,461 [INFO] main.collect: START: Alabama / Huntsville / Flooring Services
+2026-12-14 08:16:21,461 [INFO] sources:   [Alabama / Huntsville / Flooring Services] page 1 (start=0)
+2026-12-14 08:16:21,756 [INFO] main.collect: DONE: Alabama / Huntsville / Flooring Services — 0 new leads
+2026-12-14 08:16:24,765 [INFO] main.collect: START: Alabama / Huntsville / Pressure Washing
+2026-12-14 08:16:24,765 [INFO] sources:   [Alabama / Huntsville / Pressure Washing] page 1 (start=0)
+2026-12-14 08:16:25,043 [INFO] main.collect: DONE: Alabama / Huntsville / Pressure Washing — 0 new leads
+2026-12-14 08:16:28,048 [INFO] main.collect: START: Alabama / Montgomery / Cleaning Services
+2026-12-14 08:16:28,049 [INFO] sources:   [Alabama / Montgomery / Cleaning Services] page 1 (start=0)
+2026-12-14 08:16:29,740 [INFO] main.collect: DONE: Alabama / Montgomery / Cleaning Services — 0 new leads
+2026-12-14 08:16:32,746 [INFO] main.collect: START: Alabama / Montgomery / Landscaping
+2026-12-14 08:16:32,746 [INFO] sources:   [Alabama / Montgomery / Landscaping] page 1 (start=0)
+2026-12-14 08:16:33,035 [INFO] main.collect: DONE: Alabama / Montgomery / Landscaping — 0 new leads
+2026-12-14 08:16:36,041 [INFO] main.collect: START: Alabama / Montgomery / Plumbing
+2026-12-14 08:16:36,041 [INFO] sources:   [Alabama / Montgomery / Plumbing] page 1 (start=0)
+2026-12-14 08:16:36,338 [INFO] main.collect: DONE: Alabama / Montgomery / Plumbing — 0 new leads
+2026-12-14 08:16:39,344 [INFO] main.collect: START: Alabama / Montgomery / Roofing
+2026-12-14 08:16:39,344 [INFO] sources:   [Alabama / Montgomery / Roofing] page 1 (start=0)
+2026-12-14 08:16:39,638 [INFO] main.collect: DONE: Alabama / Montgomery / Roofing — 0 new leads
+2026-12-14 08:16:42,643 [INFO] main.collect: START: Alabama / Montgomery / Moving Services
+2026-12-14 08:16:42,643 [INFO] sources:   [Alabama / Montgomery / Moving Services] page 1 (start=0)
+2026-12-14 08:16:42,952 [INFO] main.collect: DONE: Alabama / Montgomery / Moving Services — 0 new leads
+2026-12-14 08:16:45,957 [INFO] main.collect: START: Alabama / Montgomery / Handyman Services
+2026-12-14 08:16:45,957 [INFO] sources:   [Alabama / Montgomery / Handyman Services] page 1 (start=0)
+2026-12-14 08:16:46,232 [INFO] main.collect: DONE: Alabama / Montgomery / Handyman Services — 0 new leads
+2026-12-14 08:16:49,238 [INFO] main.collect: START: Alabama / Montgomery / Painting Contractors
+2026-12-14 08:16:49,238 [INFO] sources:   [Alabama / Montgomery / Painting Contractors] page 1 (start=0)
+2026-12-14 08:16:49,523 [INFO] main.collect: DONE: Alabama / Montgomery / Painting Contractors — 0 new leads
+2026-12-14 08:16:52,528 [INFO] main.collect: START: Alabama / Montgomery / HVAC Services
+2026-12-14 08:16:52,528 [INFO] sources:   [Alabama / Montgomery / HVAC Services] page 1 (start=0)
+2026-12-14 08:16:52,809 [INFO] main.collect: DONE: Alabama / Montgomery / HVAC Services — 0 new leads
+2026-12-14 08:16:55,815 [INFO] main.collect: START: Alabama / Montgomery / Electrical Contractors
+2026-12-14 08:16:55,815 [INFO] sources:   [Alabama / Montgomery / Electrical Contractors] page 1 (start=0)
+2026-12-14 08:16:56,105 [INFO] main.collect: DONE: Alabama / Montgomery / Electrical Contractors — 0 new leads
+2026-12-14 08:16:59,110 [INFO] main.collect: START: Alabama / Montgomery / Pest Control
+2026-12-14 08:16:59,111 [INFO] sources:   [Alabama / Montgomery / Pest Control] page 1 (start=0)
+2026-12-14 08:16:59,383 [INFO] main.collect: DONE: Alabama / Montgomery / Pest Control — 0 new leads
+2026-12-14 08:17:02,388 [INFO] main.collect: START: Alabama / Montgomery / Flooring Services
+2026-12-14 08:17:02,388 [INFO] sources:   [Alabama / Montgomery / Flooring Services] page 1 (start=0)
+2026-12-14 08:17:02,680 [INFO] main.collect: DONE: Alabama / Montgomery / Flooring Services — 0 new leads
+2026-12-14 08:17:05,685 [INFO] main.collect: START: Alabama / Montgomery / Pressure Washing
+2026-12-14 08:17:05,686 [INFO] sources:   [Alabama / Montgomery / Pressure Washing] page 1 (start=0)
+2026-12-14 08:17:06,031 [INFO] main.collect: DONE: Alabama / Montgomery / Pressure Washing — 0 new leads
+2026-12-14 08:17:09,037 [INFO] main.collect: START: Alabama / Mobile / Cleaning Services
+2026-12-14 08:17:09,037 [INFO] sources:   [Alabama / Mobile / Cleaning Services] page 1 (start=0)
+2026-12-14 08:17:10,751 [INFO] main.collect: DONE: Alabama / Mobile / Cleaning Services — 0 new leads
+2026-12-14 08:17:13,756 [INFO] main.collect: START: Alabama / Mobile / Landscaping
+2026-12-14 08:17:13,756 [INFO] sources:   [Alabama / Mobile / Landscaping] page 1 (start=0)
+2026-12-14 08:17:14,047 [INFO] main.collect: DONE: Alabama / Mobile / Landscaping — 0 new leads
+2026-12-14 08:17:17,052 [INFO] main.collect: START: Alabama / Mobile / Plumbing
+2026-12-14 08:17:17,052 [INFO] sources:   [Alabama / Mobile / Plumbing] page 1 (start=0)
+2026-12-14 08:17:17,335 [INFO] main.collect: DONE: Alabama / Mobile / Plumbing — 0 new leads
+2026-12-14 08:17:20,341 [INFO] main.collect: START: Alabama / Mobile / Roofing
+2026-12-14 08:17:20,341 [INFO] sources:   [Alabama / Mobile / Roofing] page 1 (start=0)
+2026-12-14 08:17:20,628 [INFO] main.collect: DONE: Alabama / Mobile / Roofing — 0 new leads
+2026-12-14 08:17:23,634 [INFO] main.collect: START: Alabama / Mobile / Moving Services
+2026-12-14 08:17:23,634 [INFO] sources:   [Alabama / Mobile / Moving Services] page 1 (start=0)
+2026-12-14 08:17:23,959 [INFO] main.collect: DONE: Alabama / Mobile / Moving Services — 0 new leads
+2026-12-14 08:17:26,964 [INFO] main.collect: START: Alabama / Mobile / Handyman Services
+2026-12-14 08:17:26,965 [INFO] sources:   [Alabama / Mobile / Handyman Services] page 1 (start=0)
+2026-12-14 08:17:27,237 [INFO] main.collect: DONE: Alabama / Mobile / Handyman Services — 0 new leads
+2026-12-14 08:17:30,243 [INFO] main.collect: START: Alabama / Mobile / Painting Contractors
+2026-12-14 08:17:30,243 [INFO] sources:   [Alabama / Mobile / Painting Contractors] page 1 (start=0)
+2026-12-14 08:17:30,536 [INFO] main.collect: DONE: Alabama / Mobile / Painting Contractors — 0 new leads
+2026-12-14 08:17:33,542 [INFO] main.collect: START: Alabama / Mobile / HVAC Services
+2026-12-14 08:17:33,542 [INFO] sources:   [Alabama / Mobile / HVAC Services] page 1 (start=0)
+2026-12-14 08:17:33,831 [INFO] main.collect: DONE: Alabama / Mobile / HVAC Services — 0 new leads
+2026-12-14 08:17:36,837 [INFO] main.collect: START: Alabama / Mobile / Electrical Contractors
+2026-12-14 08:17:36,837 [INFO] sources:   [Alabama / Mobile / Electrical Contractors] page 1 (start=0)
+2026-12-14 08:17:37,143 [INFO] main.collect: DONE: Alabama / Mobile / Electrical Contractors — 0 new leads
+2026-12-14 08:17:40,149 [INFO] main.collect: START: Alabama / Mobile / Pest Control
+2026-12-14 08:17:40,149 [INFO] sources:   [Alabama / Mobile / Pest Control] page 1 (start=0)
+2026-12-14 08:17:40,422 [INFO] main.collect: DONE: Alabama / Mobile / Pest Control — 0 new leads
+2026-12-14 08:17:43,428 [INFO] main.collect: START: Alabama / Mobile / Flooring Services
+2026-12-14 08:17:43,429 [INFO] sources:   [Alabama / Mobile / Flooring Services] page 1 (start=0)
+2026-12-14 08:17:43,720 [INFO] main.collect: DONE: Alabama / Mobile / Flooring Services — 0 new leads
+2026-12-14 08:17:46,725 [INFO] main.collect: START: Alabama / Mobile / Pressure Washing
+2026-12-14 08:17:46,726 [INFO] sources:   [Alabama / Mobile / Pressure Washing] page 1 (start=0)
+2026-12-14 08:17:47,006 [INFO] main.collect: DONE: Alabama / Mobile / Pressure Washing — 0 new leads
+2026-12-14 08:17:50,011 [INFO] main.collect: START: Alaska / Anchorage / Cleaning Services
+2026-12-14 08:17:50,011 [INFO] sources:   [Alaska / Anchorage / Cleaning Services] page 1 (start=0)
+2026-12-14 08:17:51,709 [INFO] main.collect: DONE: Alaska / Anchorage / Cleaning Services — 0 new leads
+2026-12-14 08:17:54,715 [INFO] main.collect: START: Alaska / Anchorage / Landscaping
+2026-12-14 08:17:54,715 [INFO] sources:   [Alaska / Anchorage / Landscaping] page 1 (start=0)
+2026-12-14 08:17:55,011 [INFO] main.collect: DONE: Alaska / Anchorage / Landscaping — 0 new leads
+2026-12-14 08:17:58,017 [INFO] main.collect: START: Alaska / Anchorage / Plumbing
+2026-12-14 08:17:58,017 [INFO] sources:   [Alaska / Anchorage / Plumbing] page 1 (start=0)
+2026-12-14 08:17:58,311 [INFO] main.collect: DONE: Alaska / Anchorage / Plumbing — 0 new leads
+2026-12-14 08:18:01,316 [INFO] main.collect: START: Alaska / Anchorage / Roofing
+2026-12-14 08:18:01,317 [INFO] sources:   [Alaska / Anchorage / Roofing] page 1 (start=0)
+2026-12-14 08:18:01,612 [INFO] main.collect: DONE: Alaska / Anchorage / Roofing — 0 new leads
+2026-12-14 08:18:04,618 [INFO] main.collect: START: Alaska / Anchorage / Moving Services
+2026-12-14 08:18:04,619 [INFO] sources:   [Alaska / Anchorage / Moving Services] page 1 (start=0)
+2026-12-14 08:18:05,115 [INFO] main.collect: DONE: Alaska / Anchorage / Moving Services — 0 new leads
+2026-12-14 08:18:08,121 [INFO] main.collect: START: Alaska / Anchorage / Handyman Services
+2026-12-14 08:18:08,121 [INFO] sources:   [Alaska / Anchorage / Handyman Services] page 1 (start=0)
+2026-12-14 08:18:08,393 [INFO] main.collect: DONE: Alaska / Anchorage / Handyman Services — 0 new leads
+2026-12-14 08:18:11,398 [INFO] main.collect: START: Alaska / Anchorage / Painting Contractors
+2026-12-14 08:18:11,399 [INFO] sources:   [Alaska / Anchorage / Painting Contractors] page 1 (start=0)
+2026-12-14 08:18:11,767 [INFO] main.collect: DONE: Alaska / Anchorage / Painting Contractors — 0 new leads
+2026-12-14 08:18:14,773 [INFO] main.collect: START: Alaska / Anchorage / HVAC Services
+2026-12-14 08:18:14,773 [INFO] sources:   [Alaska / Anchorage / HVAC Services] page 1 (start=0)
+2026-12-14 08:18:15,065 [INFO] main.collect: DONE: Alaska / Anchorage / HVAC Services — 0 new leads
+2026-12-14 08:18:18,071 [INFO] main.collect: START: Alaska / Anchorage / Electrical Contractors
+2026-12-14 08:18:18,071 [INFO] sources:   [Alaska / Anchorage / Electrical Contractors] page 1 (start=0)
+2026-12-14 08:18:18,412 [INFO] main.collect: DONE: Alaska / Anchorage / Electrical Contractors — 0 new leads
+2026-12-14 08:18:21,417 [INFO] main.collect: START: Alaska / Anchorage / Pest Control
+2026-12-14 08:18:21,417 [INFO] sources:   [Alaska / Anchorage / Pest Control] page 1 (start=0)
+2026-12-14 08:18:21,695 [INFO] main.collect: DONE: Alaska / Anchorage / Pest Control — 0 new leads
+2026-12-14 08:18:24,700 [INFO] main.collect: START: Alaska / Anchorage / Flooring Services
+2026-12-14 08:18:24,700 [INFO] sources:   [Alaska / Anchorage / Flooring Services] page 1 (start=0)
+2026-12-14 08:18:25,049 [INFO] main.collect: DONE: Alaska / Anchorage / Flooring Services — 0 new leads
+2026-12-14 08:18:28,055 [INFO] main.collect: START: Alaska / Anchorage / Pressure Washing
+2026-12-14 08:18:28,055 [INFO] sources:   [Alaska / Anchorage / Pressure Washing] page 1 (start=0)
+2026-12-14 08:18:28,332 [INFO] main.collect: DONE: Alaska / Anchorage / Pressure Washing — 0 new leads
+2026-12-14 08:18:31,337 [INFO] main.collect: START: Alaska / Fairbanks / Cleaning Services
+2026-12-14 08:18:31,338 [INFO] sources:   [Alaska / Fairbanks / Cleaning Services] page 1 (start=0)
+2026-12-14 08:18:32,901 [INFO] main.collect: DONE: Alaska / Fairbanks / Cleaning Services — 0 new leads
+2026-12-14 08:18:35,907 [INFO] main.collect: START: Alaska / Fairbanks / Landscaping
+2026-12-14 08:18:35,907 [INFO] sources:   [Alaska / Fairbanks / Landscaping] page 1 (start=0)
+2026-12-14 08:18:36,189 [INFO] main.collect: DONE: Alaska / Fairbanks / Landscaping — 0 new leads
+2026-12-14 08:18:39,195 [INFO] main.collect: START: Alaska / Fairbanks / Plumbing
+2026-12-14 08:18:39,195 [INFO] sources:   [Alaska / Fairbanks / Plumbing] page 1 (start=0)
+2026-12-14 08:18:39,478 [INFO] main.collect: DONE: Alaska / Fairbanks / Plumbing — 0 new leads
+2026-12-14 08:18:42,483 [INFO] main.collect: START: Alaska / Fairbanks / Roofing
+2026-12-14 08:18:42,484 [INFO] sources:   [Alaska / Fairbanks / Roofing] page 1 (start=0)
+2026-12-14 08:18:42,770 [INFO] main.collect: DONE: Alaska / Fairbanks / Roofing — 0 new leads
+2026-12-14 08:18:45,775 [INFO] main.collect: START: Alaska / Fairbanks / Moving Services
+2026-12-14 08:18:45,776 [INFO] sources:   [Alaska / Fairbanks / Moving Services] page 1 (start=0)
+2026-12-14 08:18:46,076 [INFO] main.collect: DONE: Alaska / Fairbanks / Moving Services — 0 new leads
+2026-12-14 08:18:49,081 [INFO] main.collect: START: Alaska / Fairbanks / Handyman Services
+2026-12-14 08:18:49,081 [INFO] sources:   [Alaska / Fairbanks / Handyman Services] page 1 (start=0)
+2026-12-14 08:18:49,362 [INFO] main.collect: DONE: Alaska / Fairbanks / Handyman Services — 0 new leads
+2026-12-14 08:18:52,367 [INFO] main.collect: START: Alaska / Fairbanks / Painting Contractors
+2026-12-14 08:18:52,367 [INFO] sources:   [Alaska / Fairbanks / Painting Contractors] page 1 (start=0)
+2026-12-14 08:18:52,660 [INFO] main.collect: DONE: Alaska / Fairbanks / Painting Contractors — 0 new leads
+2026-12-14 08:18:55,666 [INFO] main.collect: START: Alaska / Fairbanks / HVAC Services
+2026-12-14 08:18:55,666 [INFO] sources:   [Alaska / Fairbanks / HVAC Services] page 1 (start=0)
+2026-12-14 08:18:55,945 [INFO] main.collect: DONE: Alaska / Fairbanks / HVAC Services — 0 new leads
+2026-12-14 08:18:58,951 [INFO] main.collect: START: Alaska / Fairbanks / Electrical Contractors
+2026-12-14 08:18:58,951 [INFO] sources:   [Alaska / Fairbanks / Electrical Contractors] page 1 (start=0)
+2026-12-14 08:18:59,245 [INFO] main.collect: DONE: Alaska / Fairbanks / Electrical Contractors — 0 new leads
+2026-12-14 08:19:02,251 [INFO] main.collect: START: Alaska / Fairbanks / Pest Control
+2026-12-14 08:19:02,251 [INFO] sources:   [Alaska / Fairbanks / Pest Control] page 1 (start=0)
+2026-12-14 08:19:02,524 [INFO] main.collect: DONE: Alaska / Fairbanks / Pest Control — 0 new leads
+2026-12-14 08:19:05,530 [INFO] main.collect: START: Alaska / Fairbanks / Flooring Services
+2026-12-14 08:19:05,530 [INFO] sources:   [Alaska / Fairbanks / Flooring Services] page 1 (start=0)
+2026-12-14 08:19:05,818 [INFO] main.collect: DONE: Alaska / Fairbanks / Flooring Services — 0 new leads
+2026-12-14 08:19:08,823 [INFO] main.collect: START: Alaska / Fairbanks / Pressure Washing
+2026-12-14 08:19:08,824 [INFO] sources:   [Alaska / Fairbanks / Pressure Washing] page 1 (start=0)
+2026-12-14 08:19:09,096 [INFO] main.collect: DONE: Alaska / Fairbanks / Pressure Washing — 0 new leads
+2026-12-14 08:19:12,101 [INFO] main.collect: START: Arizona / Phoenix / Cleaning Services
+2026-12-14 08:19:12,102 [INFO] sources:   [Arizona / Phoenix / Cleaning Services] page 1 (start=0)
+2026-12-14 08:19:14,020 [INFO] main.collect: DONE: Arizona / Phoenix / Cleaning Services — 0 new leads
+2026-12-14 08:19:17,026 [INFO] main.collect: START: Arizona / Phoenix / Landscaping
+2026-12-14 08:19:17,026 [INFO] sources:   [Arizona / Phoenix / Landscaping] page 1 (start=0)
+2026-12-14 08:19:17,444 [INFO] main.collect: DONE: Arizona / Phoenix / Landscaping — 0 new leads
+2026-12-14 08:19:20,449 [INFO] main.collect: START: Arizona / Phoenix / Plumbing
+2026-12-14 08:19:20,449 [INFO] sources:   [Arizona / Phoenix / Plumbing] page 1 (start=0)
+2026-12-14 08:19:21,004 [INFO] main.collect: DONE: Arizona / Phoenix / Plumbing — 0 new leads
+2026-12-14 08:19:24,009 [INFO] main.collect: START: Arizona / Phoenix / Roofing
+2026-12-14 08:19:24,009 [INFO] sources:   [Arizona / Phoenix / Roofing] page 1 (start=0)
+2026-12-14 08:19:24,510 [INFO] main.collect: DONE: Arizona / Phoenix / Roofing — 0 new leads
+2026-12-14 08:19:27,515 [INFO] main.collect: START: Arizona / Phoenix / Moving Services
+2026-12-14 08:19:27,515 [INFO] sources:   [Arizona / Phoenix / Moving Services] page 1 (start=0)
+2026-12-14 08:19:28,143 [INFO] main.collect: DONE: Arizona / Phoenix / Moving Services — 0 new leads
+2026-12-14 08:19:31,148 [INFO] main.collect: START: Arizona / Phoenix / Handyman Services
+2026-12-14 08:19:31,149 [INFO] sources:   [Arizona / Phoenix / Handyman Services] page 1 (start=0)
+2026-12-14 08:19:31,421 [INFO] main.collect: DONE: Arizona / Phoenix / Handyman Services — 0 new leads
+2026-12-14 08:19:34,427 [INFO] main.collect: START: Arizona / Phoenix / Painting Contractors
+2026-12-14 08:19:34,427 [INFO] sources:   [Arizona / Phoenix / Painting Contractors] page 1 (start=0)
+2026-12-14 08:19:35,055 [INFO] main.collect: DONE: Arizona / Phoenix / Painting Contractors — 0 new leads
+2026-12-14 08:19:38,061 [INFO] main.collect: START: Arizona / Phoenix / HVAC Services
+2026-12-14 08:19:38,061 [INFO] sources:   [Arizona / Phoenix / HVAC Services] page 1 (start=0)
+2026-12-14 08:19:38,792 [INFO] main.collect: DONE: Arizona / Phoenix / HVAC Services — 0 new leads
+2026-12-14 08:19:41,803 [INFO] main.collect: START: Arizona / Phoenix / Electrical Contractors
+2026-12-14 08:19:41,803 [INFO] sources:   [Arizona / Phoenix / Electrical Contractors] page 1 (start=0)
+2026-12-14 08:19:42,415 [INFO] main.collect: DONE: Arizona / Phoenix / Electrical Contractors — 0 new leads
+2026-12-14 08:19:45,421 [INFO] main.collect: START: Arizona / Phoenix / Pest Control
+2026-12-14 08:19:45,421 [INFO] sources:   [Arizona / Phoenix / Pest Control] page 1 (start=0)
+2026-12-14 08:19:45,702 [INFO] main.collect: DONE: Arizona / Phoenix / Pest Control — 0 new leads
+2026-12-14 08:19:48,708 [INFO] main.collect: START: Arizona / Phoenix / Flooring Services
+2026-12-14 08:19:48,708 [INFO] sources:   [Arizona / Phoenix / Flooring Services] page 1 (start=0)
+2026-12-14 08:19:49,340 [INFO] main.collect: DONE: Arizona / Phoenix / Flooring Services — 0 new leads
+2026-12-14 08:19:52,345 [INFO] main.collect: START: Arizona / Phoenix / Pressure Washing
+2026-12-14 08:19:52,345 [INFO] sources:   [Arizona / Phoenix / Pressure Washing] page 1 (start=0)
+2026-12-14 08:19:52,620 [INFO] main.collect: DONE: Arizona / Phoenix / Pressure Washing — 0 new leads
+2026-12-14 08:19:55,625 [INFO] main.collect: START: Arizona / Tucson / Cleaning Services
+2026-12-14 08:19:55,625 [INFO] sources:   [Arizona / Tucson / Cleaning Services] page 1 (start=0)
+2026-12-14 08:19:57,181 [INFO] main.collect: DONE: Arizona / Tucson / Cleaning Services — 0 new leads
+2026-12-14 08:20:00,187 [INFO] main.collect: START: Arizona / Tucson / Landscaping
+2026-12-14 08:20:00,187 [INFO] sources:   [Arizona / Tucson / Landscaping] page 1 (start=0)
+2026-12-14 08:20:00,508 [INFO] main.collect: DONE: Arizona / Tucson / Landscaping — 0 new leads
+2026-12-14 08:20:03,514 [INFO] main.collect: START: Arizona / Tucson / Plumbing
+2026-12-14 08:20:03,514 [INFO] sources:   [Arizona / Tucson / Plumbing] page 1 (start=0)
+2026-12-14 08:20:03,832 [INFO] main.collect: DONE: Arizona / Tucson / Plumbing — 0 new leads
+2026-12-14 08:20:06,843 [INFO] main.collect: START: Arizona / Tucson / Roofing
+2026-12-14 08:20:06,843 [INFO] sources:   [Arizona / Tucson / Roofing] page 1 (start=0)
+2026-12-14 08:20:07,161 [INFO] main.collect: DONE: Arizona / Tucson / Roofing — 0 new leads
+2026-12-14 08:20:10,167 [INFO] main.collect: START: Arizona / Tucson / Moving Services
+2026-12-14 08:20:10,167 [INFO] sources:   [Arizona / Tucson / Moving Services] page 1 (start=0)
+2026-12-14 08:20:10,797 [INFO] main.collect: DONE: Arizona / Tucson / Moving Services — 0 new leads
+2026-12-14 08:20:13,802 [INFO] main.collect: START: Arizona / Tucson / Handyman Services
+2026-12-14 08:20:13,802 [INFO] sources:   [Arizona / Tucson / Handyman Services] page 1 (start=0)
+2026-12-14 08:20:14,087 [INFO] main.collect: DONE: Arizona / Tucson / Handyman Services — 0 new leads
+2026-12-14 08:20:17,092 [INFO] main.collect: START: Arizona / Tucson / Painting Contractors
+2026-12-14 08:20:17,092 [INFO] sources:   [Arizona / Tucson / Painting Contractors] page 1 (start=0)
+2026-12-14 08:20:17,636 [INFO] main.collect: DONE: Arizona / Tucson / Painting Contractors — 0 new leads
+2026-12-14 08:20:20,642 [INFO] main.collect: START: Arizona / Tucson / HVAC Services
+2026-12-14 08:20:20,642 [INFO] sources:   [Arizona / Tucson / HVAC Services] page 1 (start=0)
+2026-12-14 08:20:20,943 [INFO] main.collect: DONE: Arizona / Tucson / HVAC Services — 0 new leads
+2026-12-14 08:20:23,949 [INFO] main.collect: START: Arizona / Tucson / Electrical Contractors
+2026-12-14 08:20:23,949 [INFO] sources:   [Arizona / Tucson / Electrical Contractors] page 1 (start=0)
+2026-12-14 08:20:24,461 [INFO] main.collect: DONE: Arizona / Tucson / Electrical Contractors — 0 new leads
+2026-12-14 08:20:27,467 [INFO] main.collect: START: Arizona / Tucson / Pest Control
+2026-12-14 08:20:27,467 [INFO] sources:   [Arizona / Tucson / Pest Control] page 1 (start=0)
+2026-12-14 08:20:27,741 [INFO] main.collect: DONE: Arizona / Tucson / Pest Control — 0 new leads
+2026-12-14 08:20:30,747 [INFO] main.collect: START: Arizona / Tucson / Flooring Services
+2026-12-14 08:20:30,747 [INFO] sources:   [Arizona / Tucson / Flooring Services] page 1 (start=0)
+2026-12-14 08:20:31,085 [INFO] main.collect: DONE: Arizona / Tucson / Flooring Services — 0 new leads
+2026-12-14 08:20:34,090 [INFO] main.collect: START: Arizona / Tucson / Pressure Washing
+2026-12-14 08:20:34,090 [INFO] sources:   [Arizona / Tucson / Pressure Washing] page 1 (start=0)
+2026-12-14 08:20:34,366 [INFO] main.collect: DONE: Arizona / Tucson / Pressure Washing — 0 new leads
+2026-12-14 08:20:37,372 [INFO] main.collect: START: Arizona / Flagstaff / Cleaning Services
+2026-12-14 08:20:37,372 [INFO] sources:   [Arizona / Flagstaff / Cleaning Services] page 1 (start=0)
+2026-12-14 08:20:38,926 [INFO] main.collect: DONE: Arizona / Flagstaff / Cleaning Services — 0 new leads
+2026-12-14 08:20:41,931 [INFO] main.collect: START: Arizona / Flagstaff / Landscaping
+2026-12-14 08:20:41,931 [INFO] sources:   [Arizona / Flagstaff / Landscaping] page 1 (start=0)
+2026-12-14 08:20:42,220 [INFO] main.collect: DONE: Arizona / Flagstaff / Landscaping — 0 new leads
+2026-12-14 08:20:45,225 [INFO] main.collect: START: Arizona / Flagstaff / Plumbing
+2026-12-14 08:20:45,226 [INFO] sources:   [Arizona / Flagstaff / Plumbing] page 1 (start=0)
+2026-12-14 08:20:45,518 [INFO] main.collect: DONE: Arizona / Flagstaff / Plumbing — 0 new leads
+2026-12-14 08:20:48,524 [INFO] main.collect: START: Arizona / Flagstaff / Roofing
+2026-12-14 08:20:48,524 [INFO] sources:   [Arizona / Flagstaff / Roofing] page 1 (start=0)
+2026-12-14 08:20:48,811 [INFO] main.collect: DONE: Arizona / Flagstaff / Roofing — 0 new leads
+2026-12-14 08:20:51,817 [INFO] main.collect: START: Arizona / Flagstaff / Moving Services
+2026-12-14 08:20:51,817 [INFO] sources:   [Arizona / Flagstaff / Moving Services] page 1 (start=0)
+2026-12-14 08:20:52,205 [INFO] main.collect: DONE: Arizona / Flagstaff / Moving Services — 0 new leads
+2026-12-14 08:20:55,210 [INFO] main.collect: START: Arizona / Flagstaff / Handyman Services
+2026-12-14 08:20:55,210 [INFO] sources:   [Arizona / Flagstaff / Handyman Services] page 1 (start=0)
+2026-12-14 08:20:55,486 [INFO] main.collect: DONE: Arizona / Flagstaff / Handyman Services — 0 new leads
+2026-12-14 08:20:58,492 [INFO] main.collect: START: Arizona / Flagstaff / Painting Contractors
+2026-12-14 08:20:58,493 [INFO] sources:   [Arizona / Flagstaff / Painting Contractors] page 1 (start=0)
+2026-12-14 08:20:58,799 [INFO] main.collect: DONE: Arizona / Flagstaff / Painting Contractors — 0 new leads
+2026-12-14 08:21:01,805 [INFO] main.collect: START: Arizona / Flagstaff / HVAC Services
+2026-12-14 08:21:01,806 [INFO] sources:   [Arizona / Flagstaff / HVAC Services] page 1 (start=0)
+2026-12-14 08:21:02,087 [INFO] main.collect: DONE: Arizona / Flagstaff / HVAC Services — 0 new leads
+2026-12-14 08:21:05,093 [INFO] main.collect: START: Arizona / Flagstaff / Electrical Contractors
+2026-12-14 08:21:05,093 [INFO] sources:   [Arizona / Flagstaff / Electrical Contractors] page 1 (start=0)
+2026-12-14 08:21:05,395 [INFO] main.collect: DONE: Arizona / Flagstaff / Electrical Contractors — 0 new leads
+2026-12-14 08:21:08,399 [INFO] main.collect: START: Arizona / Flagstaff / Pest Control
+2026-12-14 08:21:08,400 [INFO] sources:   [Arizona / Flagstaff / Pest Control] page 1 (start=0)
+2026-12-14 08:21:08,672 [INFO] main.collect: DONE: Arizona / Flagstaff / Pest Control — 0 new leads
+2026-12-14 08:21:11,677 [INFO] main.collect: START: Arizona / Flagstaff / Flooring Services
+2026-12-14 08:21:11,678 [INFO] sources:   [Arizona / Flagstaff / Flooring Services] page 1 (start=0)
+2026-12-14 08:21:11,972 [INFO] main.collect: DONE: Arizona / Flagstaff / Flooring Services — 0 new leads
+2026-12-14 08:21:14,980 [INFO] main.collect: START: Arizona / Flagstaff / Pressure Washing
+2026-12-14 08:21:14,980 [INFO] sources:   [Arizona / Flagstaff / Pressure Washing] page 1 (start=0)
+2026-12-14 08:21:15,261 [INFO] main.collect: DONE: Arizona / Flagstaff / Pressure Washing — 0 new leads
+2026-12-14 08:21:18,267 [INFO] main.collect: START: Arizona / Prescott / Cleaning Services
+2026-12-14 08:21:18,267 [INFO] sources:   [Arizona / Prescott / Cleaning Services] page 1 (start=0)
+2026-12-14 08:21:19,824 [INFO] main.collect: DONE: Arizona / Prescott / Cleaning Services — 0 new leads
+2026-12-14 08:21:22,829 [INFO] main.collect: START: Arizona / Prescott / Landscaping
+2026-12-14 08:21:22,829 [INFO] sources:   [Arizona / Prescott / Landscaping] page 1 (start=0)
+2026-12-14 08:21:23,121 [INFO] main.collect: DONE: Arizona / Prescott / Landscaping — 0 new leads
+2026-12-14 08:21:26,126 [INFO] main.collect: START: Arizona / Prescott / Plumbing
+2026-12-14 08:21:26,126 [INFO] sources:   [Arizona / Prescott / Plumbing] page 1 (start=0)
+2026-12-14 08:21:26,419 [INFO] main.collect: DONE: Arizona / Prescott / Plumbing — 0 new leads
+2026-12-14 08:21:29,424 [INFO] main.collect: START: Arizona / Prescott / Roofing
+2026-12-14 08:21:29,424 [INFO] sources:   [Arizona / Prescott / Roofing] page 1 (start=0)
+2026-12-14 08:21:29,712 [INFO] main.collect: DONE: Arizona / Prescott / Roofing — 0 new leads
+2026-12-14 08:21:32,718 [INFO] main.collect: START: Arizona / Prescott / Moving Services
+2026-12-14 08:21:32,718 [INFO] sources:   [Arizona / Prescott / Moving Services] page 1 (start=0)
+2026-12-14 08:21:33,109 [INFO] main.collect: DONE: Arizona / Prescott / Moving Services — 0 new leads
+2026-12-14 08:21:36,114 [INFO] main.collect: START: Arizona / Prescott / Handyman Services
+2026-12-14 08:21:36,115 [INFO] sources:   [Arizona / Prescott / Handyman Services] page 1 (start=0)
+2026-12-14 08:21:36,391 [INFO] main.collect: DONE: Arizona / Prescott / Handyman Services — 0 new leads
+2026-12-14 08:21:39,396 [INFO] main.collect: START: Arizona / Prescott / Painting Contractors
+2026-12-14 08:21:39,396 [INFO] sources:   [Arizona / Prescott / Painting Contractors] page 1 (start=0)
+2026-12-14 08:21:39,720 [INFO] main.collect: DONE: Arizona / Prescott / Painting Contractors — 0 new leads
+2026-12-14 08:21:42,725 [INFO] main.collect: START: Arizona / Prescott / HVAC Services
+2026-12-14 08:21:42,726 [INFO] sources:   [Arizona / Prescott / HVAC Services] page 1 (start=0)
+2026-12-14 08:21:43,016 [INFO] main.collect: DONE: Arizona / Prescott / HVAC Services — 0 new leads
+2026-12-14 08:21:46,021 [INFO] main.collect: START: Arizona / Prescott / Electrical Contractors
+2026-12-14 08:21:46,021 [INFO] sources:   [Arizona / Prescott / Electrical Contractors] page 1 (start=0)
+2026-12-14 08:21:46,344 [INFO] main.collect: DONE: Arizona / Prescott / Electrical Contractors — 0 new leads
+2026-12-14 08:21:49,349 [INFO] main.collect: START: Arizona / Prescott / Pest Control
+2026-12-14 08:21:49,350 [INFO] sources:   [Arizona / Prescott / Pest Control] page 1 (start=0)
+2026-12-14 08:21:49,622 [INFO] main.collect: DONE: Arizona / Prescott / Pest Control — 0 new leads
+2026-12-14 08:21:52,627 [INFO] main.collect: START: Arizona / Prescott / Flooring Services
+2026-12-14 08:21:52,627 [INFO] sources:   [Arizona / Prescott / Flooring Services] page 1 (start=0)
+2026-12-14 08:21:52,946 [INFO] main.collect: DONE: Arizona / Prescott / Flooring Services — 0 new leads
+2026-12-14 08:21:55,951 [INFO] main.collect: START: Arizona / Prescott / Pressure Washing
+2026-12-14 08:21:55,951 [INFO] sources:   [Arizona / Prescott / Pressure Washing] page 1 (start=0)
+2026-12-14 08:21:56,225 [INFO] main.collect: DONE: Arizona / Prescott / Pressure Washing — 0 new leads
+2026-12-14 08:21:59,231 [INFO] main.collect: START: Arizona / Yuma / Cleaning Services
+2026-12-14 08:21:59,231 [INFO] sources:   [Arizona / Yuma / Cleaning Services] page 1 (start=0)
+2026-12-14 08:22:00,868 [INFO] main.collect: DONE: Arizona / Yuma / Cleaning Services — 0 new leads
+2026-12-14 08:22:03,873 [INFO] main.collect: START: Arizona / Yuma / Landscaping
+2026-12-14 08:22:03,873 [INFO] sources:   [Arizona / Yuma / Landscaping] page 1 (start=0)
+2026-12-14 08:22:04,160 [INFO] main.collect: DONE: Arizona / Yuma / Landscaping — 0 new leads
+2026-12-14 08:22:07,166 [INFO] main.collect: START: Arizona / Yuma / Plumbing
+2026-12-14 08:22:07,166 [INFO] sources:   [Arizona / Yuma / Plumbing] page 1 (start=0)
+2026-12-14 08:22:07,458 [INFO] main.collect: DONE: Arizona / Yuma / Plumbing — 0 new leads
+2026-12-14 08:22:10,464 [INFO] main.collect: START: Arizona / Yuma / Roofing
+2026-12-14 08:22:10,464 [INFO] sources:   [Arizona / Yuma / Roofing] page 1 (start=0)
+2026-12-14 08:22:10,749 [INFO] main.collect: DONE: Arizona / Yuma / Roofing — 0 new leads
+2026-12-14 08:22:13,755 [INFO] main.collect: START: Arizona / Yuma / Moving Services
+2026-12-14 08:22:13,756 [INFO] sources:   [Arizona / Yuma / Moving Services] page 1 (start=0)
+2026-12-14 08:22:14,091 [INFO] main.collect: DONE: Arizona / Yuma / Moving Services — 0 new leads
+2026-12-14 08:22:17,097 [INFO] main.collect: START: Arizona / Yuma / Handyman Services
+2026-12-14 08:22:17,097 [INFO] sources:   [Arizona / Yuma / Handyman Services] page 1 (start=0)
+2026-12-14 08:22:17,371 [INFO] main.collect: DONE: Arizona / Yuma / Handyman Services — 0 new leads
+2026-12-14 08:22:20,376 [INFO] main.collect: START: Arizona / Yuma / Painting Contractors
+2026-12-14 08:22:20,376 [INFO] sources:   [Arizona / Yuma / Painting Contractors] page 1 (start=0)
+2026-12-14 08:22:20,672 [INFO] main.collect: DONE: Arizona / Yuma / Painting Contractors — 0 new leads
+2026-12-14 08:22:23,677 [INFO] main.collect: START: Arizona / Yuma / HVAC Services
+2026-12-14 08:22:23,678 [INFO] sources:   [Arizona / Yuma / HVAC Services] page 1 (start=0)
+2026-12-14 08:22:23,967 [INFO] main.collect: DONE: Arizona / Yuma / HVAC Services — 0 new leads
+2026-12-14 08:22:26,972 [INFO] main.collect: START: Arizona / Yuma / Electrical Contractors
+2026-12-14 08:22:26,972 [INFO] sources:   [Arizona / Yuma / Electrical Contractors] page 1 (start=0)
+2026-12-14 08:22:27,277 [INFO] main.collect: DONE: Arizona / Yuma / Electrical Contractors — 0 new leads
+2026-12-14 08:22:30,283 [INFO] main.collect: START: Arizona / Yuma / Pest Control
+2026-12-14 08:22:30,283 [INFO] sources:   [Arizona / Yuma / Pest Control] page 1 (start=0)
+2026-12-14 08:22:30,558 [INFO] main.collect: DONE: Arizona / Yuma / Pest Control — 0 new leads
+2026-12-14 08:22:33,563 [INFO] main.collect: START: Arizona / Yuma / Flooring Services
+2026-12-14 08:22:33,564 [INFO] sources:   [Arizona / Yuma / Flooring Services] page 1 (start=0)
+2026-12-14 08:22:33,868 [INFO] main.collect: DONE: Arizona / Yuma / Flooring Services — 0 new leads
+2026-12-14 08:22:36,873 [INFO] main.collect: START: Arizona / Yuma / Pressure Washing
+2026-12-14 08:22:36,873 [INFO] sources:   [Arizona / Yuma / Pressure Washing] page 1 (start=0)
+2026-12-14 08:22:37,150 [INFO] main.collect: DONE: Arizona / Yuma / Pressure Washing — 0 new leads
+2026-12-14 08:22:40,155 [INFO] main.collect: START: Arizona / Sierra Vista / Cleaning Services
+2026-12-14 08:22:40,156 [INFO] sources:   [Arizona / Sierra Vista / Cleaning Services] page 1 (start=0)
+2026-12-14 08:22:41,853 [INFO] main.collect: DONE: Arizona / Sierra Vista / Cleaning Services — 0 new leads
+2026-12-14 08:22:44,864 [INFO] main.collect: START: Arizona / Sierra Vista / Landscaping
+2026-12-14 08:22:44,865 [INFO] sources:   [Arizona / Sierra Vista / Landscaping] page 1 (start=0)
+2026-12-14 08:22:45,150 [INFO] main.collect: DONE: Arizona / Sierra Vista / Landscaping — 0 new leads
+2026-12-14 08:22:48,156 [INFO] main.collect: START: Arizona / Sierra Vista / Plumbing
+2026-12-14 08:22:48,157 [INFO] sources:   [Arizona / Sierra Vista / Plumbing] page 1 (start=0)
+2026-12-14 08:22:48,452 [INFO] main.collect: DONE: Arizona / Sierra Vista / Plumbing — 0 new leads
+2026-12-14 08:22:51,457 [INFO] main.collect: START: Arizona / Sierra Vista / Roofing
+2026-12-14 08:22:51,458 [INFO] sources:   [Arizona / Sierra Vista / Roofing] page 1 (start=0)
+2026-12-14 08:22:51,756 [INFO] main.collect: DONE: Arizona / Sierra Vista / Roofing — 0 new leads
+2026-12-14 08:22:54,761 [INFO] main.collect: START: Arizona / Sierra Vista / Moving Services
+2026-12-14 08:22:54,762 [INFO] sources:   [Arizona / Sierra Vista / Moving Services] page 1 (start=0)
+2026-12-14 08:22:55,076 [INFO] main.collect: DONE: Arizona / Sierra Vista / Moving Services — 0 new leads
+2026-12-14 08:22:58,081 [INFO] main.collect: START: Arizona / Sierra Vista / Handyman Services
+2026-12-14 08:22:58,081 [INFO] sources:   [Arizona / Sierra Vista / Handyman Services] page 1 (start=0)
+2026-12-14 08:22:58,389 [INFO] main.collect: DONE: Arizona / Sierra Vista / Handyman Services — 0 new leads
+2026-12-14 08:23:01,398 [INFO] main.collect: START: Arizona / Sierra Vista / Painting Contractors
+2026-12-14 08:23:01,398 [INFO] sources:   [Arizona / Sierra Vista / Painting Contractors] page 1 (start=0)
+2026-12-14 08:23:01,691 [INFO] main.collect: DONE: Arizona / Sierra Vista / Painting Contractors — 0 new leads
+2026-12-14 08:23:04,696 [INFO] main.collect: START: Arizona / Sierra Vista / HVAC Services
+2026-12-14 08:23:04,696 [INFO] sources:   [Arizona / Sierra Vista / HVAC Services] page 1 (start=0)
+2026-12-14 08:23:04,984 [INFO] main.collect: DONE: Arizona / Sierra Vista / HVAC Services — 0 new leads
+2026-12-14 08:23:07,989 [INFO] main.collect: START: Arizona / Sierra Vista / Electrical Contractors
+2026-12-14 08:23:07,989 [INFO] sources:   [Arizona / Sierra Vista / Electrical Contractors] page 1 (start=0)
+2026-12-14 08:23:08,289 [INFO] main.collect: DONE: Arizona / Sierra Vista / Electrical Contractors — 0 new leads
+2026-12-14 08:23:11,294 [INFO] main.collect: START: Arizona / Sierra Vista / Pest Control
+2026-12-14 08:23:11,295 [INFO] sources:   [Arizona / Sierra Vista / Pest Control] page 1 (start=0)
+2026-12-14 08:23:11,567 [INFO] main.collect: DONE: Arizona / Sierra Vista / Pest Control — 0 new leads
+2026-12-14 08:23:14,572 [INFO] main.collect: START: Arizona / Sierra Vista / Flooring Services
+2026-12-14 08:23:14,572 [INFO] sources:   [Arizona / Sierra Vista / Flooring Services] page 1 (start=0)
+2026-12-14 08:23:14,856 [INFO] main.collect: DONE: Arizona / Sierra Vista / Flooring Services — 0 new leads
+2026-12-14 08:23:17,862 [INFO] main.collect: START: Arizona / Sierra Vista / Pressure Washing
+2026-12-14 08:23:17,862 [INFO] sources:   [Arizona / Sierra Vista / Pressure Washing] page 1 (start=0)
+2026-12-14 08:23:18,139 [INFO] main.collect: DONE: Arizona / Sierra Vista / Pressure Washing — 0 new leads
+2026-12-14 08:23:21,144 [INFO] main.collect: START: Arkansas / Fayetteville / Cleaning Services
+2026-12-14 08:23:21,144 [INFO] sources:   [Arkansas / Fayetteville / Cleaning Services] page 1 (start=0)
+2026-12-14 08:23:22,675 [INFO] main.collect: DONE: Arkansas / Fayetteville / Cleaning Services — 0 new leads
+2026-12-14 08:23:25,681 [INFO] main.collect: START: Arkansas / Fayetteville / Landscaping
+2026-12-14 08:23:25,681 [INFO] sources:   [Arkansas / Fayetteville / Landscaping] page 1 (start=0)
+2026-12-14 08:23:25,978 [INFO] main.collect: DONE: Arkansas / Fayetteville / Landscaping — 0 new leads
+2026-12-14 08:23:28,984 [INFO] main.collect: START: Arkansas / Fayetteville / Plumbing
+2026-12-14 08:23:28,985 [INFO] sources:   [Arkansas / Fayetteville / Plumbing] page 1 (start=0)
+2026-12-14 08:23:29,272 [INFO] main.collect: DONE: Arkansas / Fayetteville / Plumbing — 0 new leads
+2026-12-14 08:23:32,278 [INFO] main.collect: START: Arkansas / Fayetteville / Roofing
+2026-12-14 08:23:32,278 [INFO] sources:   [Arkansas / Fayetteville / Roofing] page 1 (start=0)
+2026-12-14 08:23:32,569 [INFO] main.collect: DONE: Arkansas / Fayetteville / Roofing — 0 new leads
+2026-12-14 08:23:35,574 [INFO] main.collect: START: Arkansas / Fayetteville / Moving Services
+2026-12-14 08:23:35,574 [INFO] sources:   [Arkansas / Fayetteville / Moving Services] page 1 (start=0)
+2026-12-14 08:23:35,916 [INFO] main.collect: DONE: Arkansas / Fayetteville / Moving Services — 0 new leads
+2026-12-14 08:23:38,921 [INFO] main.collect: START: Arkansas / Fayetteville / Handyman Services
+2026-12-14 08:23:38,921 [INFO] sources:   [Arkansas / Fayetteville / Handyman Services] page 1 (start=0)
+2026-12-14 08:23:39,194 [INFO] main.collect: DONE: Arkansas / Fayetteville / Handyman Services — 0 new leads
+2026-12-14 08:23:40,562 [INFO] main: Stopped early. Use same command to resume.
+2026-12-14 08:23:40,563 [INFO] main: Total leads in DB: 0
+2026-12-14 08:23:40,563 [WARNING] exporter: No leads to export.
+2026-12-14 08:23:42,921 [INFO] database: Database initialized at D:\winner\email marketing\craiglist\leads.db
+2026-12-14 08:23:42,921 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Cleaning Services
+2026-12-14 08:23:42,922 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Landscaping
+2026-12-14 08:23:42,922 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Plumbing
+2026-12-14 08:23:42,922 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Roofing
+2026-12-14 08:23:42,923 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Moving Services
+2026-12-14 08:23:42,923 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Handyman Services
+2026-12-14 08:23:42,924 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Painting Contractors
+2026-12-14 08:23:42,924 [INFO] main.collect: SKIP (done): Alabama / Birmingham / HVAC Services
+2026-12-14 08:23:42,924 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Electrical Contractors
+2026-12-14 08:23:42,925 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Pest Control
+2026-12-14 08:23:42,925 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Flooring Services
+2026-12-14 08:23:42,925 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Pressure Washing
+2026-12-14 08:23:42,926 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Cleaning Services
+2026-12-14 08:23:42,926 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Landscaping
+2026-12-14 08:23:42,926 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Plumbing
+2026-12-14 08:23:42,927 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Roofing
+2026-12-14 08:23:42,927 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Moving Services
+2026-12-14 08:23:42,928 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Handyman Services
+2026-12-14 08:23:42,928 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Painting Contractors
+2026-12-14 08:23:42,928 [INFO] main.collect: SKIP (done): Alabama / Huntsville / HVAC Services
+2026-12-14 08:23:42,929 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Electrical Contractors
+2026-12-14 08:23:42,929 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Pest Control
+2026-12-14 08:23:42,930 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Flooring Services
+2026-12-14 08:23:42,930 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Pressure Washing
+2026-12-14 08:23:42,930 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Cleaning Services
+2026-12-14 08:23:42,931 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Landscaping
+2026-12-14 08:23:42,931 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Plumbing
+2026-12-14 08:23:42,931 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Roofing
+2026-12-14 08:23:42,932 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Moving Services
+2026-12-14 08:23:42,932 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Handyman Services
+2026-12-14 08:23:42,932 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Painting Contractors
+2026-12-14 08:23:42,933 [INFO] main.collect: SKIP (done): Alabama / Montgomery / HVAC Services
+2026-12-14 08:23:42,933 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Electrical Contractors
+2026-12-14 08:23:42,933 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Pest Control
+2026-12-14 08:23:42,933 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Flooring Services
+2026-12-14 08:23:42,934 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Pressure Washing
+2026-12-14 08:23:42,934 [INFO] main.collect: SKIP (done): Alabama / Mobile / Cleaning Services
+2026-12-14 08:23:42,934 [INFO] main.collect: SKIP (done): Alabama / Mobile / Landscaping
+2026-12-14 08:23:42,935 [INFO] main.collect: SKIP (done): Alabama / Mobile / Plumbing
+2026-12-14 08:23:42,935 [INFO] main.collect: SKIP (done): Alabama / Mobile / Roofing
+2026-12-14 08:23:42,935 [INFO] main.collect: SKIP (done): Alabama / Mobile / Moving Services
+2026-12-14 08:23:42,936 [INFO] main.collect: SKIP (done): Alabama / Mobile / Handyman Services
+2026-12-14 08:23:42,936 [INFO] main.collect: SKIP (done): Alabama / Mobile / Painting Contractors
+2026-12-14 08:23:42,936 [INFO] main.collect: SKIP (done): Alabama / Mobile / HVAC Services
+2026-12-14 08:23:42,937 [INFO] main.collect: SKIP (done): Alabama / Mobile / Electrical Contractors
+2026-12-14 08:23:42,937 [INFO] main.collect: SKIP (done): Alabama / Mobile / Pest Control
+2026-12-14 08:23:42,937 [INFO] main.collect: SKIP (done): Alabama / Mobile / Flooring Services
+2026-12-14 08:23:42,938 [INFO] main.collect: SKIP (done): Alabama / Mobile / Pressure Washing
+2026-12-14 08:23:42,938 [INFO] main.collect: SKIP (done): Alaska / Anchorage / Cleaning Services
+2026-12-14 08:23:42,938 [INFO] main.collect: SKIP (done): Alaska / Anchorage / Landscaping
+2026-12-14 08:23:42,939 [INFO] main.collect: SKIP (done): Alaska / Anchorage / Plumbing
+2026-12-14 08:23:42,939 [INFO] main.collect: SKIP (done): Alaska / Anchorage / Roofing
+2026-12-14 08:23:42,939 [INFO] main.collect: SKIP (done): Alaska / Anchorage / Moving Services
+2026-12-14 08:23:42,940 [INFO] main.collect: SKIP (done): Alaska / Anchorage / Handyman Services
+2026-12-14 08:23:42,940 [INFO] main.collect: SKIP (done): Alaska / Anchorage / Painting Contractors
+2026-12-14 08:23:42,940 [INFO] main.collect: SKIP (done): Alaska / Anchorage / HVAC Services
+2026-12-14 08:23:42,940 [INFO] main.collect: SKIP (done): Alaska / Anchorage / Electrical Contractors
+2026-12-14 08:23:42,941 [INFO] main.collect: SKIP (done): Alaska / Anchorage / Pest Control
+2026-12-14 08:23:42,941 [INFO] main.collect: SKIP (done): Alaska / Anchorage / Flooring Services
+2026-12-14 08:23:42,941 [INFO] main.collect: SKIP (done): Alaska / Anchorage / Pressure Washing
+2026-12-14 08:23:42,942 [INFO] main.collect: SKIP (done): Alaska / Fairbanks / Cleaning Services
+2026-12-14 08:23:42,942 [INFO] main.collect: SKIP (done): Alaska / Fairbanks / Landscaping
+2026-12-14 08:23:42,942 [INFO] main.collect: SKIP (done): Alaska / Fairbanks / Plumbing
+2026-12-14 08:23:42,943 [INFO] main.collect: SKIP (done): Alaska / Fairbanks / Roofing
+2026-12-14 08:23:42,943 [INFO] main.collect: SKIP (done): Alaska / Fairbanks / Moving Services
+2026-12-14 08:23:42,943 [INFO] main.collect: SKIP (done): Alaska / Fairbanks / Handyman Services
+2026-12-14 08:23:42,944 [INFO] main.collect: SKIP (done): Alaska / Fairbanks / Painting Contractors
+2026-12-14 08:23:42,944 [INFO] main.collect: SKIP (done): Alaska / Fairbanks / HVAC Services
+2026-12-14 08:23:42,944 [INFO] main.collect: SKIP (done): Alaska / Fairbanks / Electrical Contractors
+2026-12-14 08:23:42,944 [INFO] main.collect: SKIP (done): Alaska / Fairbanks / Pest Control
+2026-12-14 08:23:42,945 [INFO] main.collect: SKIP (done): Alaska / Fairbanks / Flooring Services
+2026-12-14 08:23:42,945 [INFO] main.collect: SKIP (done): Alaska / Fairbanks / Pressure Washing
+2026-12-14 08:23:42,945 [INFO] main.collect: SKIP (done): Arizona / Phoenix / Cleaning Services
+2026-12-14 08:23:42,946 [INFO] main.collect: SKIP (done): Arizona / Phoenix / Landscaping
+2026-12-14 08:23:42,946 [INFO] main.collect: SKIP (done): Arizona / Phoenix / Plumbing
+2026-12-14 08:23:42,946 [INFO] main.collect: SKIP (done): Arizona / Phoenix / Roofing
+2026-12-14 08:23:42,947 [INFO] main.collect: SKIP (done): Arizona / Phoenix / Moving Services
+2026-12-14 08:23:42,947 [INFO] main.collect: SKIP (done): Arizona / Phoenix / Handyman Services
+2026-12-14 08:23:42,947 [INFO] main.collect: SKIP (done): Arizona / Phoenix / Painting Contractors
+2026-12-14 08:23:42,948 [INFO] main.collect: SKIP (done): Arizona / Phoenix / HVAC Services
+2026-12-14 08:23:42,948 [INFO] main.collect: SKIP (done): Arizona / Phoenix / Electrical Contractors
+2026-12-14 08:23:42,948 [INFO] main.collect: SKIP (done): Arizona / Phoenix / Pest Control
+2026-12-14 08:23:42,949 [INFO] main.collect: SKIP (done): Arizona / Phoenix / Flooring Services
+2026-12-14 08:23:42,949 [INFO] main.collect: SKIP (done): Arizona / Phoenix / Pressure Washing
+2026-12-14 08:23:42,949 [INFO] main.collect: SKIP (done): Arizona / Tucson / Cleaning Services
+2026-12-14 08:23:42,949 [INFO] main.collect: SKIP (done): Arizona / Tucson / Landscaping
+2026-12-14 08:23:42,950 [INFO] main.collect: SKIP (done): Arizona / Tucson / Plumbing
+2026-12-14 08:23:42,950 [INFO] main.collect: SKIP (done): Arizona / Tucson / Roofing
+2026-12-14 08:23:42,951 [INFO] main.collect: SKIP (done): Arizona / Tucson / Moving Services
+2026-12-14 08:23:42,951 [INFO] main.collect: SKIP (done): Arizona / Tucson / Handyman Services
+2026-12-14 08:23:42,952 [INFO] main.collect: SKIP (done): Arizona / Tucson / Painting Contractors
+2026-12-14 08:23:42,952 [INFO] main.collect: SKIP (done): Arizona / Tucson / HVAC Services
+2026-12-14 08:23:42,952 [INFO] main.collect: SKIP (done): Arizona / Tucson / Electrical Contractors
+2026-12-14 08:23:42,953 [INFO] main.collect: SKIP (done): Arizona / Tucson / Pest Control
+2026-12-14 08:23:42,953 [INFO] main.collect: SKIP (done): Arizona / Tucson / Flooring Services
+2026-12-14 08:23:42,953 [INFO] main.collect: SKIP (done): Arizona / Tucson / Pressure Washing
+2026-12-14 08:23:42,954 [INFO] main.collect: SKIP (done): Arizona / Flagstaff / Cleaning Services
+2026-12-14 08:23:42,954 [INFO] main.collect: SKIP (done): Arizona / Flagstaff / Landscaping
+2026-12-14 08:23:42,954 [INFO] main.collect: SKIP (done): Arizona / Flagstaff / Plumbing
+2026-12-14 08:23:42,955 [INFO] main.collect: SKIP (done): Arizona / Flagstaff / Roofing
+2026-12-14 08:23:42,955 [INFO] main.collect: SKIP (done): Arizona / Flagstaff / Moving Services
+2026-12-14 08:23:42,955 [INFO] main.collect: SKIP (done): Arizona / Flagstaff / Handyman Services
+2026-12-14 08:23:42,956 [INFO] main.collect: SKIP (done): Arizona / Flagstaff / Painting Contractors
+2026-12-14 08:23:42,956 [INFO] main.collect: SKIP (done): Arizona / Flagstaff / HVAC Services
+2026-12-14 08:23:42,957 [INFO] main.collect: SKIP (done): Arizona / Flagstaff / Electrical Contractors
+2026-12-14 08:23:42,957 [INFO] main.collect: SKIP (done): Arizona / Flagstaff / Pest Control
+2026-12-14 08:23:42,957 [INFO] main.collect: SKIP (done): Arizona / Flagstaff / Flooring Services
+2026-12-14 08:23:42,958 [INFO] main.collect: SKIP (done): Arizona / Flagstaff / Pressure Washing
+2026-12-14 08:23:42,958 [INFO] main.collect: SKIP (done): Arizona / Prescott / Cleaning Services
+2026-12-14 08:23:42,958 [INFO] main.collect: SKIP (done): Arizona / Prescott / Landscaping
+2026-12-14 08:23:42,959 [INFO] main.collect: SKIP (done): Arizona / Prescott / Plumbing
+2026-12-14 08:23:42,959 [INFO] main.collect: SKIP (done): Arizona / Prescott / Roofing
+2026-12-14 08:23:42,959 [INFO] main.collect: SKIP (done): Arizona / Prescott / Moving Services
+2026-12-14 08:23:42,960 [INFO] main.collect: SKIP (done): Arizona / Prescott / Handyman Services
+2026-12-14 08:23:42,960 [INFO] main.collect: SKIP (done): Arizona / Prescott / Painting Contractors
+2026-12-14 08:23:42,960 [INFO] main.collect: SKIP (done): Arizona / Prescott / HVAC Services
+2026-12-14 08:23:42,961 [INFO] main.collect: SKIP (done): Arizona / Prescott / Electrical Contractors
+2026-12-14 08:23:42,961 [INFO] main.collect: SKIP (done): Arizona / Prescott / Pest Control
+2026-12-14 08:23:42,961 [INFO] main.collect: SKIP (done): Arizona / Prescott / Flooring Services
+2026-12-14 08:23:42,962 [INFO] main.collect: SKIP (done): Arizona / Prescott / Pressure Washing
+2026-12-14 08:23:42,962 [INFO] main.collect: SKIP (done): Arizona / Yuma / Cleaning Services
+2026-12-14 08:23:42,963 [INFO] main.collect: SKIP (done): Arizona / Yuma / Landscaping
+2026-12-14 08:23:42,963 [INFO] main.collect: SKIP (done): Arizona / Yuma / Plumbing
+2026-12-14 08:23:42,963 [INFO] main.collect: SKIP (done): Arizona / Yuma / Roofing
+2026-12-14 08:23:42,964 [INFO] main.collect: SKIP (done): Arizona / Yuma / Moving Services
+2026-12-14 08:23:42,964 [INFO] main.collect: SKIP (done): Arizona / Yuma / Handyman Services
+2026-12-14 08:23:42,964 [INFO] main.collect: SKIP (done): Arizona / Yuma / Painting Contractors
+2026-12-14 08:23:42,965 [INFO] main.collect: SKIP (done): Arizona / Yuma / HVAC Services
+2026-12-14 08:23:42,965 [INFO] main.collect: SKIP (done): Arizona / Yuma / Electrical Contractors
+2026-12-14 08:23:42,965 [INFO] main.collect: SKIP (done): Arizona / Yuma / Pest Control
+2026-12-14 08:23:42,966 [INFO] main.collect: SKIP (done): Arizona / Yuma / Flooring Services
+2026-12-14 08:23:42,966 [INFO] main.collect: SKIP (done): Arizona / Yuma / Pressure Washing
+2026-12-14 08:23:42,966 [INFO] main.collect: SKIP (done): Arizona / Sierra Vista / Cleaning Services
+2026-12-14 08:23:42,967 [INFO] main.collect: SKIP (done): Arizona / Sierra Vista / Landscaping
+2026-12-14 08:23:42,967 [INFO] main.collect: SKIP (done): Arizona / Sierra Vista / Plumbing
+2026-12-14 08:23:42,967 [INFO] main.collect: SKIP (done): Arizona / Sierra Vista / Roofing
+2026-12-14 08:23:42,968 [INFO] main.collect: SKIP (done): Arizona / Sierra Vista / Moving Services
+2026-12-14 08:23:42,968 [INFO] main.collect: SKIP (done): Arizona / Sierra Vista / Handyman Services
+2026-12-14 08:23:42,968 [INFO] main.collect: SKIP (done): Arizona / Sierra Vista / Painting Contractors
+2026-12-14 08:23:42,968 [INFO] main.collect: SKIP (done): Arizona / Sierra Vista / HVAC Services
+2026-12-14 08:23:42,969 [INFO] main.collect: SKIP (done): Arizona / Sierra Vista / Electrical Contractors
+2026-12-14 08:23:42,969 [INFO] main.collect: SKIP (done): Arizona / Sierra Vista / Pest Control
+2026-12-14 08:23:42,969 [INFO] main.collect: SKIP (done): Arizona / Sierra Vista / Flooring Services
+2026-12-14 08:23:42,970 [INFO] main.collect: SKIP (done): Arizona / Sierra Vista / Pressure Washing
+2026-12-14 08:23:42,970 [INFO] main.collect: SKIP (done): Arkansas / Fayetteville / Cleaning Services
+2026-12-14 08:23:42,970 [INFO] main.collect: SKIP (done): Arkansas / Fayetteville / Landscaping
+2026-12-14 08:23:42,971 [INFO] main.collect: SKIP (done): Arkansas / Fayetteville / Plumbing
+2026-12-14 08:23:42,971 [INFO] main.collect: SKIP (done): Arkansas / Fayetteville / Roofing
+2026-12-14 08:23:42,971 [INFO] main.collect: SKIP (done): Arkansas / Fayetteville / Moving Services
+2026-12-14 08:23:42,972 [INFO] main.collect: SKIP (done): Arkansas / Fayetteville / Handyman Services
+2026-12-14 08:23:42,976 [INFO] main.collect: START: Arkansas / Fayetteville / Painting Contractors
+2026-12-14 08:23:42,976 [INFO] sources:   [Arkansas / Fayetteville / Painting Contractors] page 1 (start=0)
+2026-12-14 08:23:43,477 [INFO] main.collect: Interrupted — progress saved to DB.
+2026-12-14 08:23:43,477 [INFO] main: Stopped early. Use same command to resume.
+2026-12-14 08:23:43,477 [INFO] main: Total leads in DB: 0
+2026-12-14 08:23:43,478 [WARNING] exporter: No leads to export.
+2026-12-14 08:23:47,275 [INFO] database: Database initialized at D:\winner\email marketing\craiglist\leads.db
+2026-12-14 08:23:47,280 [INFO] main.collect: START: Texas / Dallas / Plumbing
+2026-12-14 08:23:47,280 [INFO] sources:   [Texas / Dallas / Plumbing] page 1 (start=0)
+2026-12-14 08:23:49,404 [INFO] main.collect: DONE: Texas / Dallas / Plumbing — 0 new leads
+2026-12-14 08:23:52,410 [INFO] main.collect: START: Texas / Houston / Plumbing
+2026-12-14 08:23:52,410 [INFO] sources:   [Texas / Houston / Plumbing] page 1 (start=0)
+2026-12-14 08:23:53,828 [INFO] main.collect: DONE: Texas / Houston / Plumbing — 0 new leads
+2026-12-14 08:23:56,833 [INFO] main.collect: START: Texas / Austin / Plumbing
+2026-12-14 08:23:56,833 [INFO] sources:   [Texas / Austin / Plumbing] page 1 (start=0)
+2026-12-14 08:23:58,306 [INFO] main.collect: DONE: Texas / Austin / Plumbing — 0 new leads
+2026-12-14 08:24:01,312 [INFO] main.collect: START: Texas / San Antonio / Plumbing
+2026-12-14 08:24:01,312 [INFO] sources:   [Texas / San Antonio / Plumbing] page 1 (start=0)
+2026-12-14 08:24:02,728 [INFO] main.collect: DONE: Texas / San Antonio / Plumbing — 0 new leads
+2026-12-14 08:24:05,734 [INFO] main.collect: START: Texas / El Paso / Plumbing
+2026-12-14 08:24:05,734 [INFO] sources:   [Texas / El Paso / Plumbing] page 1 (start=0)
+2026-12-14 08:24:07,300 [INFO] main.collect: DONE: Texas / El Paso / Plumbing — 0 new leads
+2026-12-14 08:24:10,305 [INFO] main.collect: START: Texas / Fort Worth / Plumbing
+2026-12-14 08:24:10,305 [INFO] sources:   [Texas / Fort Worth / Plumbing] page 1 (start=0)
+2026-12-14 08:24:10,453 [WARNING] sources: Connection error (HTTPSConnectionPool(host='ftworth.craigslist.org', port=443): Max retries exceeded with url: /search/ski?limit=120&start=0&query=plumbing (Caused by NameResolutionError("HTTPSConnection(host='ftworth.craigslist.org', port=443): Failed to resolve 'ftworth.craigslist.org' ([Errno 11001] getaddrinfo failed)"))) on https://ftworth.craigslist.org/search/ski
+2026-12-14 08:24:15,591 [WARNING] sources: Connection error (HTTPSConnectionPool(host='ftworth.craigslist.org', port=443): Max retries exceeded with url: /search/ski?limit=120&start=0&query=plumbing (Caused by NameResolutionError("HTTPSConnection(host='ftworth.craigslist.org', port=443): Failed to resolve 'ftworth.craigslist.org' ([Errno 11001] getaddrinfo failed)"))) on https://ftworth.craigslist.org/search/ski
+2026-12-14 08:24:20,737 [WARNING] sources: Connection error (HTTPSConnectionPool(host='ftworth.craigslist.org', port=443): Max retries exceeded with url: /search/ski?limit=120&start=0&query=plumbing (Caused by NameResolutionError("HTTPSConnection(host='ftworth.craigslist.org', port=443): Failed to resolve 'ftworth.craigslist.org' ([Errno 11001] getaddrinfo failed)"))) on https://ftworth.craigslist.org/search/ski
+2026-12-14 08:24:20,742 [INFO] main.collect: DONE: Texas / Fort Worth / Plumbing — 0 new leads
+2026-12-14 08:24:23,748 [INFO] main.collect: START: Texas / Lubbock / Plumbing
+2026-12-14 08:24:23,748 [INFO] sources:   [Texas / Lubbock / Plumbing] page 1 (start=0)
+2026-12-14 08:24:25,117 [INFO] main.collect: DONE: Texas / Lubbock / Plumbing — 0 new leads
+2026-12-14 08:24:28,123 [INFO] main.collect: START: Texas / Corpus Christi / Plumbing
+2026-12-14 08:24:28,123 [INFO] sources:   [Texas / Corpus Christi / Plumbing] page 1 (start=0)
+2026-12-14 08:24:29,518 [INFO] main.collect: DONE: Texas / Corpus Christi / Plumbing — 0 new leads
+2026-12-14 08:24:32,523 [INFO] main.collect: START: Texas / Amarillo / Plumbing
+2026-12-14 08:24:32,523 [INFO] sources:   [Texas / Amarillo / Plumbing] page 1 (start=0)
+2026-12-14 08:24:33,889 [INFO] main.collect: DONE: Texas / Amarillo / Plumbing — 0 new leads
+2026-12-14 08:24:36,895 [INFO] main.collect: START: Texas / Wichita Falls / Plumbing
+2026-12-14 08:24:36,895 [INFO] sources:   [Texas / Wichita Falls / Plumbing] page 1 (start=0)
+2026-12-14 08:24:38,264 [INFO] main.collect: DONE: Texas / Wichita Falls / Plumbing — 0 new leads
+2026-12-14 08:24:41,269 [INFO] main.collect: START: Texas / Abilene / Plumbing
+2026-12-14 08:24:41,269 [INFO] sources:   [Texas / Abilene / Plumbing] page 1 (start=0)
+2026-12-14 08:24:42,602 [INFO] main.collect: DONE: Texas / Abilene / Plumbing — 0 new leads
+2026-12-14 08:24:45,608 [INFO] main.collect: START: Texas / San Angelo / Plumbing
+2026-12-14 08:24:45,608 [INFO] sources:   [Texas / San Angelo / Plumbing] page 1 (start=0)
+2026-12-14 08:24:47,051 [INFO] main.collect: DONE: Texas / San Angelo / Plumbing — 0 new leads
+2026-12-14 08:24:50,057 [INFO] main.collect: START: Texas / Beaumont / Plumbing
+2026-12-14 08:24:50,057 [INFO] sources:   [Texas / Beaumont / Plumbing] page 1 (start=0)
+2026-12-14 08:24:51,433 [INFO] main.collect: DONE: Texas / Beaumont / Plumbing — 0 new leads
+2026-12-14 08:24:54,439 [INFO] main.collect: START: Texas / Waco / Plumbing
+2026-12-14 08:24:54,439 [INFO] sources:   [Texas / Waco / Plumbing] page 1 (start=0)
+2026-12-14 08:24:55,809 [INFO] main.collect: DONE: Texas / Waco / Plumbing — 0 new leads
+2026-12-14 08:24:58,815 [INFO] main.collect: START: Texas / Brownsville / Plumbing
+2026-12-14 08:24:58,815 [INFO] sources:   [Texas / Brownsville / Plumbing] page 1 (start=0)
+2026-12-14 08:25:00,191 [INFO] main.collect: DONE: Texas / Brownsville / Plumbing — 0 new leads
+2026-12-14 08:25:03,197 [INFO] main.collect: START: Texas / Laredo / Plumbing
+2026-12-14 08:25:03,197 [INFO] sources:   [Texas / Laredo / Plumbing] page 1 (start=0)
+2026-12-14 08:25:04,588 [INFO] main.collect: DONE: Texas / Laredo / Plumbing — 0 new leads
+2026-12-14 08:25:07,593 [INFO] main.collect: START: Texas / Midland-Odessa / Plumbing
+2026-12-14 08:25:07,594 [INFO] sources:   [Texas / Midland-Odessa / Plumbing] page 1 (start=0)
+2026-12-14 08:25:07,735 [WARNING] sources: Connection error (HTTPSConnectionPool(host='midlandodessa.craigslist.org', port=443): Max retries exceeded with url: /search/ski?limit=120&start=0&query=plumbing (Caused by NameResolutionError("HTTPSConnection(host='midlandodessa.craigslist.org', port=443): Failed to resolve 'midlandodessa.craigslist.org' ([Errno 11001] getaddrinfo failed)"))) on https://midlandodessa.craigslist.org/search/ski
+2026-12-14 08:25:12,853 [WARNING] sources: Connection error (HTTPSConnectionPool(host='midlandodessa.craigslist.org', port=443): Max retries exceeded with url: /search/ski?limit=120&start=0&query=plumbing (Caused by NameResolutionError("HTTPSConnection(host='midlandodessa.craigslist.org', port=443): Failed to resolve 'midlandodessa.craigslist.org' ([Errno 11001] getaddrinfo failed)"))) on https://midlandodessa.craigslist.org/search/ski
+2026-12-14 08:25:17,859 [WARNING] sources: Connection error (HTTPSConnectionPool(host='midlandodessa.craigslist.org', port=443): Max retries exceeded with url: /search/ski?limit=120&start=0&query=plumbing (Caused by NameResolutionError("HTTPSConnection(host='midlandodessa.craigslist.org', port=443): Failed to resolve 'midlandodessa.craigslist.org' ([Errno 11001] getaddrinfo failed)"))) on https://midlandodessa.craigslist.org/search/ski
+2026-12-14 08:25:17,863 [INFO] main.collect: DONE: Texas / Midland-Odessa / Plumbing — 0 new leads
+2026-12-14 08:25:20,869 [INFO] main.collect: START: Texas / Killeen / Plumbing
+2026-12-14 08:25:20,869 [INFO] sources:   [Texas / Killeen / Plumbing] page 1 (start=0)
+2026-12-14 08:25:22,239 [INFO] main.collect: DONE: Texas / Killeen / Plumbing — 0 new leads
+2026-12-14 08:25:25,244 [INFO] main.collect: START: Texas / College Station / Plumbing
+2026-12-14 08:25:25,244 [INFO] sources:   [Texas / College Station / Plumbing] page 1 (start=0)
+2026-12-14 08:25:26,635 [INFO] main.collect: DONE: Texas / College Station / Plumbing — 0 new leads
+2026-12-14 08:25:29,641 [INFO] main.collect: START: Texas / Texarkana / Plumbing
+2026-12-14 08:25:29,641 [INFO] sources:   [Texas / Texarkana / Plumbing] page 1 (start=0)
+2026-12-14 08:25:30,927 [INFO] main.collect: DONE: Texas / Texarkana / Plumbing — 0 new leads
+2026-12-14 08:25:33,933 [INFO] main.collect: START: Texas / East Texas / Plumbing
+2026-12-14 08:25:33,933 [INFO] sources:   [Texas / East Texas / Plumbing] page 1 (start=0)
+2026-12-14 08:25:35,324 [INFO] main.collect: DONE: Texas / East Texas / Plumbing — 0 new leads
+2026-12-14 08:25:38,324 [INFO] main.collect: Collection finished. Total new leads this run: 0
+2026-12-14 08:25:38,325 [INFO] main: Total leads in DB: 0
+2026-12-14 08:25:38,325 [WARNING] exporter: No leads to export.
+2026-12-14 09:06:58,848 [INFO] database: Database initialized at D:\winner\email marketing\craiglist\leads.db
+2026-12-14 09:06:58,852 [INFO] main.collect: START: Alabama / Birmingham / Cleaning Services
+2026-12-14 09:06:58,852 [INFO] sources:   [Alabama / Birmingham / Cleaning Services] page 1 (s=0)
+2026-12-14 09:07:09,015 [INFO] main.collect: DONE: Alabama / Birmingham / Cleaning Services — 4 new leads
+2026-12-14 09:07:12,021 [INFO] main.collect: START: Alabama / Birmingham / Landscaping
+2026-12-14 09:07:12,021 [INFO] sources:   [Alabama / Birmingham / Landscaping] page 1 (s=0)
+2026-12-14 09:07:15,223 [INFO] main.collect: DONE: Alabama / Birmingham / Landscaping — 1 new leads
+2026-12-14 09:07:18,228 [INFO] main.collect: START: Alabama / Birmingham / Plumbing
+2026-12-14 09:07:18,229 [INFO] sources:   [Alabama / Birmingham / Plumbing] page 1 (s=0)
+2026-12-14 09:07:39,343 [INFO] main.collect: DONE: Alabama / Birmingham / Plumbing — 7 new leads
+2026-12-14 09:07:42,349 [INFO] main.collect: START: Alabama / Birmingham / Roofing
+2026-12-14 09:07:42,350 [INFO] sources:   [Alabama / Birmingham / Roofing] page 1 (s=0)
+2026-12-14 09:07:56,072 [INFO] main.collect: DONE: Alabama / Birmingham / Roofing — 4 new leads
+2026-12-14 09:07:59,077 [INFO] main.collect: START: Alabama / Birmingham / Moving Services
+2026-12-14 09:07:59,077 [INFO] sources:   [Alabama / Birmingham / Moving Services] page 1 (s=0)
+2026-12-14 09:08:14,088 [INFO] main.collect: DONE: Alabama / Birmingham / Moving Services — 6 new leads
+2026-12-14 09:08:17,093 [INFO] main.collect: START: Alabama / Birmingham / Handyman Services
+2026-12-14 09:08:17,094 [INFO] sources:   [Alabama / Birmingham / Handyman Services] page 1 (s=0)
+2026-12-14 09:08:19,203 [INFO] main.collect: DONE: Alabama / Birmingham / Handyman Services — 1 new leads
+2026-12-14 09:08:22,208 [INFO] main.collect: START: Alabama / Birmingham / Painting Contractors
+2026-12-14 09:08:22,209 [INFO] sources:   [Alabama / Birmingham / Painting Contractors] page 1 (s=0)
+2026-12-14 09:08:43,132 [INFO] main.collect: DONE: Alabama / Birmingham / Painting Contractors — 2 new leads
+2026-12-14 09:08:46,137 [INFO] main.collect: START: Alabama / Birmingham / HVAC Services
+2026-12-14 09:08:46,138 [INFO] sources:   [Alabama / Birmingham / HVAC Services] page 1 (s=0)
+2026-12-14 09:08:59,980 [INFO] main.collect: DONE: Alabama / Birmingham / HVAC Services — 3 new leads
+2026-12-14 09:09:02,986 [INFO] main.collect: START: Alabama / Birmingham / Electrical Contractors
+2026-12-14 09:09:02,986 [INFO] sources:   [Alabama / Birmingham / Electrical Contractors] page 1 (s=0)
+2026-12-14 09:09:22,546 [INFO] main.collect: DONE: Alabama / Birmingham / Electrical Contractors — 1 new leads
+2026-12-14 09:09:25,552 [INFO] main.collect: START: Alabama / Birmingham / Pest Control
+2026-12-14 09:09:25,552 [INFO] sources:   [Alabama / Birmingham / Pest Control] page 1 (s=0)
+2026-12-14 09:09:25,695 [INFO] main.collect: DONE: Alabama / Birmingham / Pest Control — 0 new leads
+2026-12-14 09:09:28,701 [INFO] main.collect: START: Alabama / Birmingham / Flooring Services
+2026-12-14 09:09:28,701 [INFO] sources:   [Alabama / Birmingham / Flooring Services] page 1 (s=0)
+2026-12-14 09:10:04,232 [INFO] main.collect: DONE: Alabama / Birmingham / Flooring Services — 7 new leads
+2026-12-14 09:10:07,237 [INFO] main.collect: START: Alabama / Birmingham / Pressure Washing
+2026-12-14 09:10:07,238 [INFO] sources:   [Alabama / Birmingham / Pressure Washing] page 1 (s=0)
+2026-12-14 09:10:10,747 [INFO] main.collect: DONE: Alabama / Birmingham / Pressure Washing — 2 new leads
+2026-12-14 09:10:13,753 [INFO] main.collect: START: Alabama / Huntsville / Cleaning Services
+2026-12-14 09:10:13,753 [INFO] sources:   [Alabama / Huntsville / Cleaning Services] page 1 (s=0)
+2026-12-14 09:10:17,972 [INFO] main.collect: DONE: Alabama / Huntsville / Cleaning Services — 2 new leads
+2026-12-14 09:10:20,977 [INFO] main.collect: START: Alabama / Huntsville / Landscaping
+2026-12-14 09:10:20,977 [INFO] sources:   [Alabama / Huntsville / Landscaping] page 1 (s=0)
+2026-12-14 09:10:21,122 [INFO] main.collect: DONE: Alabama / Huntsville / Landscaping — 0 new leads
+2026-12-14 09:10:24,126 [INFO] main.collect: START: Alabama / Huntsville / Plumbing
+2026-12-14 09:10:24,126 [INFO] sources:   [Alabama / Huntsville / Plumbing] page 1 (s=0)
+2026-12-14 09:10:31,338 [INFO] main.collect: DONE: Alabama / Huntsville / Plumbing — 3 new leads
+2026-12-14 09:10:34,345 [INFO] main.collect: START: Alabama / Huntsville / Roofing
+2026-12-14 09:10:34,345 [INFO] sources:   [Alabama / Huntsville / Roofing] page 1 (s=0)
+2026-12-14 09:10:42,112 [INFO] main.collect: DONE: Alabama / Huntsville / Roofing — 3 new leads
+2026-12-14 09:10:45,118 [INFO] main.collect: START: Alabama / Huntsville / Moving Services
+2026-12-14 09:10:45,118 [INFO] sources:   [Alabama / Huntsville / Moving Services] page 1 (s=0)
+2026-12-14 09:10:54,297 [INFO] main.collect: DONE: Alabama / Huntsville / Moving Services — 3 new leads
+2026-12-14 09:10:57,303 [INFO] main.collect: START: Alabama / Huntsville / Handyman Services
+2026-12-14 09:10:57,303 [INFO] sources:   [Alabama / Huntsville / Handyman Services] page 1 (s=0)
+2026-12-14 09:11:02,018 [INFO] main.collect: DONE: Alabama / Huntsville / Handyman Services — 2 new leads
+2026-12-14 09:11:05,023 [INFO] main.collect: START: Alabama / Huntsville / Painting Contractors
+2026-12-14 09:11:05,024 [INFO] sources:   [Alabama / Huntsville / Painting Contractors] page 1 (s=0)
+2026-12-14 09:11:25,256 [INFO] main.collect: DONE: Alabama / Huntsville / Painting Contractors — 6 new leads
+2026-12-14 09:11:28,262 [INFO] main.collect: START: Alabama / Huntsville / HVAC Services
+2026-12-14 09:11:28,262 [INFO] sources:   [Alabama / Huntsville / HVAC Services] page 1 (s=0)
+2026-12-14 09:11:33,764 [INFO] main.collect: DONE: Alabama / Huntsville / HVAC Services — 1 new leads
+2026-12-14 09:11:36,769 [INFO] main.collect: START: Alabama / Huntsville / Electrical Contractors
+2026-12-14 09:11:36,769 [INFO] sources:   [Alabama / Huntsville / Electrical Contractors] page 1 (s=0)
+2026-12-14 09:11:46,936 [INFO] main.collect: DONE: Alabama / Huntsville / Electrical Contractors — 2 new leads
+2026-12-14 09:11:49,941 [INFO] main.collect: START: Alabama / Huntsville / Pest Control
+2026-12-14 09:11:49,941 [INFO] sources:   [Alabama / Huntsville / Pest Control] page 1 (s=0)
+2026-12-14 09:11:50,087 [INFO] main.collect: DONE: Alabama / Huntsville / Pest Control — 0 new leads
+2026-12-14 09:11:53,092 [INFO] main.collect: START: Alabama / Huntsville / Flooring Services
+2026-12-14 09:11:53,092 [INFO] sources:   [Alabama / Huntsville / Flooring Services] page 1 (s=0)
+2026-12-14 09:11:55,603 [INFO] main.collect: DONE: Alabama / Huntsville / Flooring Services — 0 new leads
+2026-12-14 09:11:58,609 [INFO] main.collect: START: Alabama / Huntsville / Pressure Washing
+2026-12-14 09:11:58,609 [INFO] sources:   [Alabama / Huntsville / Pressure Washing] page 1 (s=0)
+2026-12-14 09:11:58,767 [INFO] main.collect: DONE: Alabama / Huntsville / Pressure Washing — 0 new leads
+2026-12-14 09:12:01,772 [INFO] main.collect: START: Alabama / Montgomery / Cleaning Services
+2026-12-14 09:12:01,773 [INFO] sources:   [Alabama / Montgomery / Cleaning Services] page 1 (s=0)
+2026-12-14 09:12:12,224 [INFO] main.collect: DONE: Alabama / Montgomery / Cleaning Services — 4 new leads
+2026-12-14 09:12:15,229 [INFO] main.collect: START: Alabama / Montgomery / Landscaping
+2026-12-14 09:12:15,229 [INFO] sources:   [Alabama / Montgomery / Landscaping] page 1 (s=0)
+2026-12-14 09:12:15,372 [INFO] main.collect: DONE: Alabama / Montgomery / Landscaping — 0 new leads
+2026-12-14 09:12:18,378 [INFO] main.collect: START: Alabama / Montgomery / Plumbing
+2026-12-14 09:12:18,378 [INFO] sources:   [Alabama / Montgomery / Plumbing] page 1 (s=0)
+2026-12-14 09:12:29,468 [INFO] main.collect: DONE: Alabama / Montgomery / Plumbing — 5 new leads
+2026-12-14 09:12:32,473 [INFO] main.collect: START: Alabama / Montgomery / Roofing
+2026-12-14 09:12:32,473 [INFO] sources:   [Alabama / Montgomery / Roofing] page 1 (s=0)
+2026-12-14 09:12:40,006 [INFO] main.collect: DONE: Alabama / Montgomery / Roofing — 2 new leads
+2026-12-14 09:12:43,012 [INFO] main.collect: START: Alabama / Montgomery / Moving Services
+2026-12-14 09:12:43,012 [INFO] sources:   [Alabama / Montgomery / Moving Services] page 1 (s=0)
+2026-12-14 09:12:45,035 [INFO] main.collect: DONE: Alabama / Montgomery / Moving Services — 1 new leads
+2026-12-14 09:12:48,041 [INFO] main.collect: START: Alabama / Montgomery / Handyman Services
+2026-12-14 09:12:48,041 [INFO] sources:   [Alabama / Montgomery / Handyman Services] page 1 (s=0)
+2026-12-14 09:12:57,601 [INFO] main.collect: DONE: Alabama / Montgomery / Handyman Services — 1 new leads
+2026-12-14 09:13:00,606 [INFO] main.collect: START: Alabama / Montgomery / Painting Contractors
+2026-12-14 09:13:00,606 [INFO] sources:   [Alabama / Montgomery / Painting Contractors] page 1 (s=0)
+2026-12-14 09:13:13,335 [INFO] main.collect: DONE: Alabama / Montgomery / Painting Contractors — 2 new leads
+2026-12-14 09:13:16,341 [INFO] main.collect: START: Alabama / Montgomery / HVAC Services
+2026-12-14 09:13:16,341 [INFO] sources:   [Alabama / Montgomery / HVAC Services] page 1 (s=0)
+2026-12-14 09:13:19,599 [INFO] main.collect: DONE: Alabama / Montgomery / HVAC Services — 1 new leads
+2026-12-14 09:13:22,604 [INFO] main.collect: START: Alabama / Montgomery / Electrical Contractors
+2026-12-14 09:13:22,604 [INFO] sources:   [Alabama / Montgomery / Electrical Contractors] page 1 (s=0)
+2026-12-14 09:13:33,209 [INFO] main.collect: DONE: Alabama / Montgomery / Electrical Contractors — 1 new leads
+2026-12-14 09:13:36,214 [INFO] main.collect: START: Alabama / Montgomery / Pest Control
+2026-12-14 09:13:36,214 [INFO] sources:   [Alabama / Montgomery / Pest Control] page 1 (s=0)
+2026-12-14 09:13:36,361 [INFO] main.collect: DONE: Alabama / Montgomery / Pest Control — 0 new leads
+2026-12-14 09:13:39,366 [INFO] main.collect: START: Alabama / Montgomery / Flooring Services
+2026-12-14 09:13:39,366 [INFO] sources:   [Alabama / Montgomery / Flooring Services] page 1 (s=0)
+2026-12-14 09:13:53,906 [INFO] main.collect: DONE: Alabama / Montgomery / Flooring Services — 0 new leads
+2026-12-14 09:13:56,911 [INFO] main.collect: START: Alabama / Montgomery / Pressure Washing
+2026-12-14 09:13:56,911 [INFO] sources:   [Alabama / Montgomery / Pressure Washing] page 1 (s=0)
+2026-12-14 09:14:04,498 [INFO] main.collect: DONE: Alabama / Montgomery / Pressure Washing — 0 new leads
+2026-12-14 09:14:07,507 [INFO] main.collect: START: Alabama / Mobile / Cleaning Services
+2026-12-14 09:14:07,507 [INFO] sources:   [Alabama / Mobile / Cleaning Services] page 1 (s=0)
+2026-12-14 09:14:10,488 [INFO] main.collect: DONE: Alabama / Mobile / Cleaning Services — 1 new leads
+2026-12-14 09:14:13,493 [INFO] main.collect: START: Alabama / Mobile / Landscaping
+2026-12-14 09:14:13,494 [INFO] sources:   [Alabama / Mobile / Landscaping] page 1 (s=0)
+2026-12-14 09:14:16,368 [INFO] main.collect: DONE: Alabama / Mobile / Landscaping — 1 new leads
+2026-12-14 09:14:19,373 [INFO] main.collect: START: Alabama / Mobile / Plumbing
+2026-12-14 09:14:19,374 [INFO] sources:   [Alabama / Mobile / Plumbing] page 1 (s=0)
+2026-12-14 09:14:26,063 [INFO] main.collect: DONE: Alabama / Mobile / Plumbing — 2 new leads
+2026-12-14 09:14:29,068 [INFO] main.collect: START: Alabama / Mobile / Roofing
+2026-12-14 09:14:29,069 [INFO] sources:   [Alabama / Mobile / Roofing] page 1 (s=0)
+2026-12-14 09:14:33,958 [INFO] main.collect: DONE: Alabama / Mobile / Roofing — 1 new leads
+2026-12-14 09:14:36,964 [INFO] main.collect: START: Alabama / Mobile / Moving Services
+2026-12-14 09:14:36,964 [INFO] sources:   [Alabama / Mobile / Moving Services] page 1 (s=0)
+2026-12-14 09:14:43,576 [INFO] main.collect: DONE: Alabama / Mobile / Moving Services — 3 new leads
+2026-12-14 09:14:46,582 [INFO] main.collect: START: Alabama / Mobile / Handyman Services
+2026-12-14 09:14:46,582 [INFO] sources:   [Alabama / Mobile / Handyman Services] page 1 (s=0)
+2026-12-14 09:14:46,726 [INFO] main.collect: DONE: Alabama / Mobile / Handyman Services — 0 new leads
+2026-12-14 09:14:49,731 [INFO] main.collect: START: Alabama / Mobile / Painting Contractors
+2026-12-14 09:14:49,732 [INFO] sources:   [Alabama / Mobile / Painting Contractors] page 1 (s=0)
+2026-12-14 09:14:59,733 [INFO] main.collect: DONE: Alabama / Mobile / Painting Contractors — 2 new leads
+2026-12-14 09:15:02,738 [INFO] main.collect: START: Alabama / Mobile / HVAC Services
+2026-12-14 09:15:02,738 [INFO] sources:   [Alabama / Mobile / HVAC Services] page 1 (s=0)
+2026-12-14 09:15:10,684 [INFO] main.collect: DONE: Alabama / Mobile / HVAC Services — 2 new leads
+2026-12-14 09:15:13,690 [INFO] main.collect: START: Alabama / Mobile / Electrical Contractors
+2026-12-14 09:15:13,690 [INFO] sources:   [Alabama / Mobile / Electrical Contractors] page 1 (s=0)
+2026-12-14 09:15:17,188 [INFO] main.collect: DONE: Alabama / Mobile / Electrical Contractors — 1 new leads
+2026-12-14 09:15:20,193 [INFO] main.collect: START: Alabama / Mobile / Pest Control
+2026-12-14 09:15:20,193 [INFO] sources:   [Alabama / Mobile / Pest Control] page 1 (s=0)
+2026-12-14 09:15:20,335 [INFO] main.collect: DONE: Alabama / Mobile / Pest Control — 0 new leads
+2026-12-14 09:15:23,341 [INFO] main.collect: START: Alabama / Mobile / Flooring Services
+2026-12-14 09:15:23,341 [INFO] sources:   [Alabama / Mobile / Flooring Services] page 1 (s=0)
+2026-12-14 09:15:42,280 [INFO] main.collect: DONE: Alabama / Mobile / Flooring Services — 4 new leads
+2026-12-14 09:15:45,285 [INFO] main.collect: START: Alabama / Mobile / Pressure Washing
+2026-12-14 09:15:45,286 [INFO] sources:   [Alabama / Mobile / Pressure Washing] page 1 (s=0)
+2026-12-14 09:15:45,434 [INFO] main.collect: DONE: Alabama / Mobile / Pressure Washing — 0 new leads
+2026-12-14 09:15:48,435 [INFO] main.collect: Collection finished. Total new leads this run: 94
+2026-12-14 09:15:48,436 [INFO] main: Total leads in DB: 94
+2026-12-14 09:15:48,437 [INFO] deduplicator: Deduplication removed 34 records (94 → 60)
+2026-12-14 09:15:48,444 [INFO] exporter: Saved CSV → D:\winner\email marketing\craiglist\output\us_leads.csv (60 rows)
+2026-12-14 09:15:48,628 [INFO] exporter: Saved Excel → D:\winner\email marketing\craiglist\output\us_leads.xlsx (13 sheets)
+2026-12-14 09:18:22,289 [INFO] database: Database initialized at D:\winner\email marketing\craiglist\leads.db
+2026-12-14 09:18:22,290 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Cleaning Services
+2026-12-14 09:18:22,290 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Landscaping
+2026-12-14 09:18:22,290 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Plumbing
+2026-12-14 09:18:22,291 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Roofing
+2026-12-14 09:18:22,291 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Moving Services
+2026-12-14 09:18:22,292 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Handyman Services
+2026-12-14 09:18:22,292 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Painting Contractors
+2026-12-14 09:18:22,292 [INFO] main.collect: SKIP (done): Alabama / Birmingham / HVAC Services
+2026-12-14 09:18:22,293 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Electrical Contractors
+2026-12-14 09:18:22,293 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Pest Control
+2026-12-14 09:18:22,293 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Flooring Services
+2026-12-14 09:18:22,294 [INFO] main.collect: SKIP (done): Alabama / Birmingham / Pressure Washing
+2026-12-14 09:18:22,294 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Cleaning Services
+2026-12-14 09:18:22,294 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Landscaping
+2026-12-14 09:18:22,295 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Plumbing
+2026-12-14 09:18:22,295 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Roofing
+2026-12-14 09:18:22,295 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Moving Services
+2026-12-14 09:18:22,296 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Handyman Services
+2026-12-14 09:18:22,296 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Painting Contractors
+2026-12-14 09:18:22,296 [INFO] main.collect: SKIP (done): Alabama / Huntsville / HVAC Services
+2026-12-14 09:18:22,297 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Electrical Contractors
+2026-12-14 09:18:22,297 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Pest Control
+2026-12-14 09:18:22,297 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Flooring Services
+2026-12-14 09:18:22,298 [INFO] main.collect: SKIP (done): Alabama / Huntsville / Pressure Washing
+2026-12-14 09:18:22,298 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Cleaning Services
+2026-12-14 09:18:22,299 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Landscaping
+2026-12-14 09:18:22,299 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Plumbing
+2026-12-14 09:18:22,299 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Roofing
+2026-12-14 09:18:22,300 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Moving Services
+2026-12-14 09:18:22,300 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Handyman Services
+2026-12-14 09:18:22,301 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Painting Contractors
+2026-12-14 09:18:22,301 [INFO] main.collect: SKIP (done): Alabama / Montgomery / HVAC Services
+2026-12-14 09:18:22,301 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Electrical Contractors
+2026-12-14 09:18:22,302 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Pest Control
+2026-12-14 09:18:22,302 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Flooring Services
+2026-12-14 09:18:22,302 [INFO] main.collect: SKIP (done): Alabama / Montgomery / Pressure Washing
+2026-12-14 09:18:22,303 [INFO] main.collect: SKIP (done): Alabama / Mobile / Cleaning Services
+2026-12-14 09:18:22,303 [INFO] main.collect: SKIP (done): Alabama / Mobile / Landscaping
+2026-12-14 09:18:22,303 [INFO] main.collect: SKIP (done): Alabama / Mobile / Plumbing
+2026-12-14 09:18:22,304 [INFO] main.collect: SKIP (done): Alabama / Mobile / Roofing
+2026-12-14 09:18:22,304 [INFO] main.collect: SKIP (done): Alabama / Mobile / Moving Services
+2026-12-14 09:18:22,304 [INFO] main.collect: SKIP (done): Alabama / Mobile / Handyman Services
+2026-12-14 09:18:22,305 [INFO] main.collect: SKIP (done): Alabama / Mobile / Painting Contractors
+2026-12-14 09:18:22,305 [INFO] main.collect: SKIP (done): Alabama / Mobile / HVAC Services
+2026-12-14 09:18:22,305 [INFO] main.collect: SKIP (done): Alabama / Mobile / Electrical Contractors
+2026-12-14 09:18:22,306 [INFO] main.collect: SKIP (done): Alabama / Mobile / Pest Control
+2026-12-14 09:18:22,306 [INFO] main.collect: SKIP (done): Alabama / Mobile / Flooring Services
+2026-12-14 09:18:22,307 [INFO] main.collect: SKIP (done): Alabama / Mobile / Pressure Washing
+2026-12-14 09:18:22,311 [INFO] main.collect: START: Alaska / Anchorage / Cleaning Services
+2026-12-14 09:18:22,311 [INFO] sources:   [Alaska / Anchorage / Cleaning Services] page 1 (s=0)
+2026-12-14 09:18:37,169 [INFO] main.collect: DONE: Alaska / Anchorage / Cleaning Services — 5 new leads
+2026-12-14 09:18:40,175 [INFO] main.collect: START: Alaska / Anchorage / Landscaping
+2026-12-14 09:18:40,175 [INFO] sources:   [Alaska / Anchorage / Landscaping] page 1 (s=0)
+2026-12-14 09:18:45,779 [INFO] main.collect: DONE: Alaska / Anchorage / Landscaping — 2 new leads
+2026-12-14 09:18:48,785 [INFO] main.collect: START: Alaska / Anchorage / Plumbing
+2026-12-14 09:18:48,786 [INFO] sources:   [Alaska / Anchorage / Plumbing] page 1 (s=0)
+2026-12-14 09:19:08,433 [INFO] main.collect: DONE: Alaska / Anchorage / Plumbing — 7 new leads
+2026-12-14 09:19:11,439 [INFO] main.collect: START: Alaska / Anchorage / Roofing
+2026-12-14 09:19:11,439 [INFO] sources:   [Alaska / Anchorage / Roofing] page 1 (s=0)
+2026-12-14 09:19:27,761 [INFO] main.collect: DONE: Alaska / Anchorage / Roofing — 5 new leads
+2026-12-14 09:19:30,767 [INFO] main.collect: START: Alaska / Anchorage / Moving Services
+2026-12-14 09:19:30,768 [INFO] sources:   [Alaska / Anchorage / Moving Services] page 1 (s=0)
+2026-12-14 09:19:46,532 [INFO] main.collect: DONE: Alaska / Anchorage / Moving Services — 7 new leads
+2026-12-14 09:19:49,538 [INFO] main.collect: START: Alaska / Anchorage / Handyman Services
+2026-12-14 09:19:49,538 [INFO] sources:   [Alaska / Anchorage / Handyman Services] page 1 (s=0)
+2026-12-14 09:19:55,323 [INFO] main.collect: DONE: Alaska / Anchorage / Handyman Services — 2 new leads
+2026-12-14 09:19:58,328 [INFO] main.collect: START: Alaska / Anchorage / Painting Contractors
+2026-12-14 09:19:58,329 [INFO] sources:   [Alaska / Anchorage / Painting Contractors] page 1 (s=0)
+2026-12-14 09:20:21,654 [INFO] main.collect: DONE: Alaska / Anchorage / Painting Contractors — 3 new leads
+2026-12-14 09:20:24,660 [INFO] main.collect: START: Alaska / Anchorage / HVAC Services
+2026-12-14 09:20:24,660 [INFO] sources:   [Alaska / Anchorage / HVAC Services] page 1 (s=0)
+2026-12-14 09:20:27,098 [INFO] main.collect: DONE: Alaska / Anchorage / HVAC Services — 0 new leads
+2026-12-14 09:20:30,105 [INFO] main.collect: START: Alaska / Anchorage / Electrical Contractors
+2026-12-14 09:20:30,105 [INFO] sources:   [Alaska / Anchorage / Electrical Contractors] page 1 (s=0)
+2026-12-14 09:20:47,554 [INFO] main.collect: DONE: Alaska / Anchorage / Electrical Contractors — 3 new leads
+2026-12-14 09:20:50,559 [INFO] main.collect: START: Alaska / Anchorage / Pest Control
+2026-12-14 09:20:50,559 [INFO] sources:   [Alaska / Anchorage / Pest Control] page 1 (s=0)
+2026-12-14 09:20:50,708 [INFO] main.collect: DONE: Alaska / Anchorage / Pest Control — 0 new leads
+2026-12-14 09:20:53,719 [INFO] main.collect: START: Alaska / Anchorage / Flooring Services
+2026-12-14 09:20:53,720 [INFO] sources:   [Alaska / Anchorage / Flooring Services] page 1 (s=0)
+2026-12-14 09:21:20,062 [INFO] main.collect: DONE: Alaska / Anchorage / Flooring Services — 3 new leads
+2026-12-14 09:21:23,068 [INFO] main.collect: START: Alaska / Anchorage / Pressure Washing
+2026-12-14 09:21:23,068 [INFO] sources:   [Alaska / Anchorage / Pressure Washing] page 1 (s=0)
+2026-12-14 09:21:26,241 [INFO] main.collect: DONE: Alaska / Anchorage / Pressure Washing — 0 new leads
+2026-12-14 09:21:29,247 [INFO] main.collect: START: Alaska / Fairbanks / Cleaning Services
+2026-12-14 09:21:29,248 [INFO] sources:   [Alaska / Fairbanks / Cleaning Services] page 1 (s=0)
+2026-12-14 09:21:29,393 [INFO] main.collect: DONE: Alaska / Fairbanks / Cleaning Services — 0 new leads
+2026-12-14 09:21:32,398 [INFO] main.collect: START: Alaska / Fairbanks / Landscaping
+2026-12-14 09:21:32,398 [INFO] sources:   [Alaska / Fairbanks / Landscaping] page 1 (s=0)
+2026-12-14 09:21:32,544 [INFO] main.collect: DONE: Alaska / Fairbanks / Landscaping — 0 new leads
+2026-12-14 09:21:35,549 [INFO] main.collect: START: Alaska / Fairbanks / Plumbing
+2026-12-14 09:21:35,550 [INFO] sources:   [Alaska / Fairbanks / Plumbing] page 1 (s=0)
+2026-12-14 09:21:38,821 [INFO] main.collect: DONE: Alaska / Fairbanks / Plumbing — 1 new leads
+2026-12-14 09:21:41,826 [INFO] main.collect: START: Alaska / Fairbanks / Roofing
+2026-12-14 09:21:41,826 [INFO] sources:   [Alaska / Fairbanks / Roofing] page 1 (s=0)
+2026-12-14 09:21:41,976 [INFO] main.collect: DONE: Alaska / Fairbanks / Roofing — 0 new leads
+2026-12-14 09:21:44,981 [INFO] main.collect: START: Alaska / Fairbanks / Moving Services
+2026-12-14 09:21:44,982 [INFO] sources:   [Alaska / Fairbanks / Moving Services] page 1 (s=0)
+2026-12-14 09:21:47,272 [INFO] main.collect: DONE: Alaska / Fairbanks / Moving Services — 1 new leads
+2026-12-14 09:21:50,277 [INFO] main.collect: START: Alaska / Fairbanks / Handyman Services
+2026-12-14 09:21:50,277 [INFO] sources:   [Alaska / Fairbanks / Handyman Services] page 1 (s=0)
+2026-12-14 09:21:50,430 [INFO] main.collect: DONE: Alaska / Fairbanks / Handyman Services — 0 new leads
+2026-12-14 09:21:53,435 [INFO] main.collect: START: Alaska / Fairbanks / Painting Contractors
+2026-12-14 09:21:53,436 [INFO] sources:   [Alaska / Fairbanks / Painting Contractors] page 1 (s=0)
+2026-12-14 09:21:58,171 [INFO] main.collect: DONE: Alaska / Fairbanks / Painting Contractors — 1 new leads
+2026-12-14 09:22:01,177 [INFO] main.collect: START: Alaska / Fairbanks / HVAC Services
+2026-12-14 09:22:01,177 [INFO] sources:   [Alaska / Fairbanks / HVAC Services] page 1 (s=0)
+2026-12-14 09:22:01,322 [INFO] main.collect: DONE: Alaska / Fairbanks / HVAC Services — 0 new leads
+2026-12-14 09:22:04,327 [INFO] main.collect: START: Alaska / Fairbanks / Electrical Contractors
+2026-12-14 09:22:04,327 [INFO] sources:   [Alaska / Fairbanks / Electrical Contractors] page 1 (s=0)
+2026-12-14 09:22:04,473 [INFO] main.collect: DONE: Alaska / Fairbanks / Electrical Contractors — 0 new leads
+2026-12-14 09:22:07,479 [INFO] main.collect: START: Alaska / Fairbanks / Pest Control
+2026-12-14 09:22:07,479 [INFO] sources:   [Alaska / Fairbanks / Pest Control] page 1 (s=0)
+2026-12-14 09:22:07,623 [INFO] main.collect: DONE: Alaska / Fairbanks / Pest Control — 0 new leads
+2026-12-14 09:22:10,628 [INFO] main.collect: START: Alaska / Fairbanks / Flooring Services
+2026-12-14 09:22:10,628 [INFO] sources:   [Alaska / Fairbanks / Flooring Services] page 1 (s=0)
+2026-12-14 09:22:15,786 [INFO] main.collect: DONE: Alaska / Fairbanks / Flooring Services — 0 new leads
+2026-12-14 09:22:18,792 [INFO] main.collect: START: Alaska / Fairbanks / Pressure Washing
+2026-12-14 09:22:18,792 [INFO] sources:   [Alaska / Fairbanks / Pressure Washing] page 1 (s=0)
+2026-12-14 09:22:18,938 [INFO] main.collect: DONE: Alaska / Fairbanks / Pressure Washing — 0 new leads
+2026-12-14 09:22:21,944 [INFO] main.collect: START: Arizona / Phoenix / Cleaning Services
+2026-12-14 09:22:21,944 [INFO] sources:   [Arizona / Phoenix / Cleaning Services] page 1 (s=0)
+2026-12-14 09:28:11,156 [INFO] main.collect: DONE: Arizona / Phoenix / Cleaning Services — 143 new leads
+2026-12-14 09:28:14,163 [INFO] main.collect: START: Arizona / Phoenix / Landscaping
+2026-12-14 09:28:14,163 [INFO] sources:   [Arizona / Phoenix / Landscaping] page 1 (s=0)
+2026-12-14 09:30:52,926 [INFO] main.collect: DONE: Arizona / Phoenix / Landscaping — 66 new leads
+2026-12-14 09:30:55,932 [INFO] main.collect: START: Arizona / Phoenix / Plumbing
+2026-12-14 09:30:55,932 [INFO] sources:   [Arizona / Phoenix / Plumbing] page 1 (s=0)
+2026-12-14 09:36:58,372 [INFO] main.collect: DONE: Arizona / Phoenix / Plumbing — 135 new leads
+2026-12-14 09:37:01,377 [INFO] main.collect: START: Arizona / Phoenix / Roofing
+2026-12-14 09:37:01,378 [INFO] sources:   [Arizona / Phoenix / Roofing] page 1 (s=0)
+2026-12-14 09:43:40,678 [INFO] main.collect: DONE: Arizona / Phoenix / Roofing — 132 new leads
+2026-12-14 09:43:43,683 [INFO] main.collect: START: Arizona / Phoenix / Moving Services
+2026-12-14 09:43:43,683 [INFO] sources:   [Arizona / Phoenix / Moving Services] page 1 (s=0)
+2026-12-14 09:48:32,953 [INFO] main.collect: DONE: Arizona / Phoenix / Moving Services — 122 new leads
+2026-12-14 09:48:35,958 [INFO] main.collect: START: Arizona / Phoenix / Handyman Services
+2026-12-14 09:48:35,959 [INFO] sources:   [Arizona / Phoenix / Handyman Services] page 1 (s=0)
+2026-12-14 09:53:01,291 [INFO] main.collect: DONE: Arizona / Phoenix / Handyman Services — 106 new leads
+2026-12-14 09:53:04,298 [INFO] main.collect: START: Arizona / Phoenix / Painting Contractors
+2026-12-14 09:53:04,298 [INFO] sources:   [Arizona / Phoenix / Painting Contractors] page 1 (s=0)
+2026-12-14 09:57:17,428 [INFO] main.collect: DONE: Arizona / Phoenix / Painting Contractors — 91 new leads
+2026-12-14 09:57:20,433 [INFO] main.collect: START: Arizona / Phoenix / HVAC Services
+2026-12-14 09:57:20,433 [INFO] sources:   [Arizona / Phoenix / HVAC Services] page 1 (s=0)
+2026-12-14 10:03:20,820 [INFO] main.collect: DONE: Arizona / Phoenix / HVAC Services — 93 new leads
+2026-12-14 10:03:23,826 [INFO] main.collect: START: Arizona / Phoenix / Electrical Contractors
+2026-12-14 10:03:23,826 [INFO] sources:   [Arizona / Phoenix / Electrical Contractors] page 1 (s=0)
+2026-12-14 10:11:14,204 [INFO] main.collect: DONE: Arizona / Phoenix / Electrical Contractors — 87 new leads
+2026-12-14 10:11:17,209 [INFO] main.collect: START: Arizona / Phoenix / Pest Control
+2026-12-14 10:11:17,209 [INFO] sources:   [Arizona / Phoenix / Pest Control] page 1 (s=0)
+2026-12-14 10:11:42,089 [INFO] main.collect: DONE: Arizona / Phoenix / Pest Control — 10 new leads
+2026-12-14 10:11:45,094 [INFO] main.collect: START: Arizona / Phoenix / Flooring Services
+2026-12-14 10:11:45,095 [INFO] sources:   [Arizona / Phoenix / Flooring Services] page 1 (s=0)
+2026-12-14 10:18:15,419 [INFO] main.collect: DONE: Arizona / Phoenix / Flooring Services — 88 new leads
+2026-12-14 10:18:18,425 [INFO] main.collect: START: Arizona / Phoenix / Pressure Washing
+2026-12-14 10:18:18,425 [INFO] sources:   [Arizona / Phoenix / Pressure Washing] page 1 (s=0)
+2026-12-14 10:19:35,515 [INFO] main.collect: DONE: Arizona / Phoenix / Pressure Washing — 12 new leads
+2026-12-14 10:19:38,520 [INFO] main.collect: START: Arizona / Tucson / Cleaning Services
+2026-12-14 10:19:38,520 [INFO] sources:   [Arizona / Tucson / Cleaning Services] page 1 (s=0)
+2026-12-14 10:20:54,544 [INFO] main.collect: DONE: Arizona / Tucson / Cleaning Services — 31 new leads
+2026-12-14 10:20:57,550 [INFO] main.collect: START: Arizona / Tucson / Landscaping
+2026-12-14 10:20:57,550 [INFO] sources:   [Arizona / Tucson / Landscaping] page 1 (s=0)
+2026-12-14 10:22:30,877 [INFO] main.collect: DONE: Arizona / Tucson / Landscaping — 39 new leads
+2026-12-14 10:22:33,883 [INFO] main.collect: START: Arizona / Tucson / Plumbing
+2026-12-14 10:22:33,883 [INFO] sources:   [Arizona / Tucson / Plumbing] page 1 (s=0)
+2026-12-14 10:28:32,258 [INFO] main.collect: DONE: Arizona / Tucson / Plumbing — 129 new leads
+2026-12-14 10:28:35,264 [INFO] main.collect: START: Arizona / Tucson / Roofing
+2026-12-14 10:28:35,264 [INFO] sources:   [Arizona / Tucson / Roofing] page 1 (s=0)
+2026-12-14 10:32:07,642 [INFO] main.collect: DONE: Arizona / Tucson / Roofing — 18 new leads
+2026-12-14 10:32:10,648 [INFO] main.collect: START: Arizona / Tucson / Moving Services
+2026-12-14 10:32:10,648 [INFO] sources:   [Arizona / Tucson / Moving Services] page 1 (s=0)
+2026-12-14 10:33:37,323 [INFO] main.collect: DONE: Arizona / Tucson / Moving Services — 35 new leads
+2026-12-14 10:33:40,329 [INFO] main.collect: START: Arizona / Tucson / Handyman Services
+2026-12-14 10:33:40,329 [INFO] sources:   [Arizona / Tucson / Handyman Services] page 1 (s=0)
+2026-12-14 10:34:03,773 [INFO] main.collect: DONE: Arizona / Tucson / Handyman Services — 7 new leads
+2026-12-14 10:34:06,779 [INFO] main.collect: START: Arizona / Tucson / Painting Contractors
+2026-12-14 10:34:06,779 [INFO] sources:   [Arizona / Tucson / Painting Contractors] page 1 (s=0)
+2026-12-14 10:39:35,543 [INFO] main.collect: DONE: Arizona / Tucson / Painting Contractors — 38 new leads
+2026-12-14 10:39:38,549 [INFO] main.collect: START: Arizona / Tucson / HVAC Services
+2026-12-14 10:39:38,549 [INFO] sources:   [Arizona / Tucson / HVAC Services] page 1 (s=0)
+2026-12-14 10:41:07,595 [INFO] main.collect: DONE: Arizona / Tucson / HVAC Services — 16 new leads
+2026-12-14 10:41:10,600 [INFO] main.collect: START: Arizona / Tucson / Electrical Contractors
+2026-12-14 10:41:10,600 [INFO] sources:   [Arizona / Tucson / Electrical Contractors] page 1 (s=0)
+2026-12-14 10:46:10,531 [INFO] main.collect: DONE: Arizona / Tucson / Electrical Contractors — 16 new leads
+2026-12-14 10:46:13,537 [INFO] main.collect: START: Arizona / Tucson / Pest Control
+2026-12-14 10:46:13,537 [INFO] sources:   [Arizona / Tucson / Pest Control] page 1 (s=0)
+2026-12-14 10:46:15,561 [INFO] main.collect: DONE: Arizona / Tucson / Pest Control — 1 new leads
+2026-12-14 10:46:18,568 [INFO] main.collect: START: Arizona / Tucson / Flooring Services
+2026-12-14 10:46:18,568 [INFO] sources:   [Arizona / Tucson / Flooring Services] page 1 (s=0)
+2026-12-14 10:47:56,727 [INFO] main.collect: DONE: Arizona / Tucson / Flooring Services — 11 new leads
+2026-12-14 10:47:59,733 [INFO] main.collect: START: Arizona / Tucson / Pressure Washing
+2026-12-14 10:47:59,733 [INFO] sources:   [Arizona / Tucson / Pressure Washing] page 1 (s=0)
+2026-12-14 10:48:10,762 [INFO] main.collect: DONE: Arizona / Tucson / Pressure Washing — 2 new leads
+2026-12-14 10:48:13,767 [INFO] main.collect: START: Arizona / Flagstaff / Cleaning Services
+2026-12-14 10:48:13,767 [INFO] sources:   [Arizona / Flagstaff / Cleaning Services] page 1 (s=0)
+2026-12-14 10:48:35,507 [INFO] main.collect: DONE: Arizona / Flagstaff / Cleaning Services — 9 new leads
+2026-12-14 10:48:38,513 [INFO] main.collect: START: Arizona / Flagstaff / Landscaping
+2026-12-14 10:48:38,513 [INFO] sources:   [Arizona / Flagstaff / Landscaping] page 1 (s=0)
+2026-12-14 10:48:52,023 [INFO] main.collect: DONE: Arizona / Flagstaff / Landscaping — 5 new leads
+2026-12-14 10:48:55,029 [INFO] main.collect: START: Arizona / Flagstaff / Plumbing
+2026-12-14 10:48:55,029 [INFO] sources:   [Arizona / Flagstaff / Plumbing] page 1 (s=0)
+2026-12-14 10:49:11,806 [INFO] main.collect: DONE: Arizona / Flagstaff / Plumbing — 5 new leads
+2026-12-14 10:49:14,812 [INFO] main.collect: START: Arizona / Flagstaff / Roofing
+2026-12-14 10:49:14,812 [INFO] sources:   [Arizona / Flagstaff / Roofing] page 1 (s=0)

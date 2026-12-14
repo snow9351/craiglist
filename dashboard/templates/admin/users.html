@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block title %}Users{% endblock %}
+{% block breadcrumb %}Users{% endblock %}
+{% block content %}
+<div class="page-header d-flex justify-content-between align-items-center">
+  <div><h1>Users</h1><p>All members with dashboard access</p></div>
+  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#inviteModal">
+    <i class="bi bi-envelope-plus me-1"></i>Invite User
+  </button>
+</div>
+
+<div class="table-card">
+  <table class="table table-hover mb-0">
+    <thead>
+      <tr><th>Name</th><th>Email</th><th>Role</th><th>Group</th><th>Joined</th></tr>
+    </thead>
+    <tbody>
+      {% for u in users %}
+      <tr>
+        <td class="fw-semibold">{{ u.name or '—' }}</td>
+        <td class="small">{{ u.email }}</td>
+        <td>
+          {% if u.role == 'admin' %}
+            <span class="badge bg-dark">Admin</span>
+          {% else %}
+            <span class="badge bg-secondary">Member</span>
+          {% endif %}
+        </td>
+        <td class="small text-muted">{{ u.team_name or '—' }}</td>
+        <td class="small text-muted">{{ u.created_at[:10] }}</td>
+      </tr>
+      {% else %}
+      <tr><td colspan="5" class="text-center text-muted py-4">No users yet.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<!-- Invite Modal -->
+<div class="modal fade" id="inviteModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <form method="POST" action="{{ url_for('admin_invite_user') }}">
+        <div class="modal-header border-0">
+          <h5 class="modal-title">Invite User</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3">
+            <label class="form-label small fw-semibold">Email Address</label>
+            <input type="email" name="email" class="form-control" required placeholder="user@gmail.com">
+          </div>
+          <div class="mb-3">
+            <label class="form-label small fw-semibold">Add to Group (optional)</label>
+            <select name="team_id" class="form-select">
+              <option value="">No group yet</option>
+              {% for t in teams %}<option value="{{ t.id }}">{{ t.name }}</option>{% endfor %}
+            </select>
+          </div>
+          <div class="alert alert-info py-2 small">
+            <i class="bi bi-info-circle me-1"></i>
+            If Gmail SMTP is not configured, the invite link will appear on screen for you to copy and share.
+          </div>
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Send Invite</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

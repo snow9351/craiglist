@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Lead Dashboard{% endblock %}</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<style>
+  body { background:#f1f5f9; }
+  .sidebar { width:220px; min-height:100vh; background:#1e293b; position:fixed; top:0; left:0; z-index:100; }
+  .sidebar .brand { padding:20px 18px; color:#fff; font-weight:700; font-size:1rem; border-bottom:1px solid #334155; }
+  .sidebar .nav-link { color:#94a3b8; padding:9px 18px; display:flex; align-items:center; gap:10px; font-size:.9rem; }
+  .sidebar .nav-link:hover, .sidebar .nav-link.active { color:#fff; background:#334155; border-radius:6px; margin:0 8px; padding:9px 10px; }
+  .sidebar .nav-section { color:#475569; font-size:.7rem; font-weight:700; text-transform:uppercase; padding:16px 18px 4px; letter-spacing:.08em; }
+  .main-content { margin-left:220px; padding:28px; }
+  .topbar { background:#fff; border-bottom:1px solid #e2e8f0; padding:12px 28px; margin-left:220px; position:sticky; top:0; z-index:99; display:flex; align-items:center; justify-content:space-between; }
+  .stat-card { background:#fff; border-radius:12px; padding:20px; border:1px solid #e2e8f0; }
+  .stat-card .value { font-size:2rem; font-weight:700; color:#1e293b; }
+  .stat-card .label { color:#64748b; font-size:.85rem; }
+  .badge-new       { background:#e2e8f0; color:#475569; }
+  .badge-contacted { background:#dbeafe; color:#1d4ed8; }
+  .badge-discussing{ background:#fef9c3; color:#854d0e; }
+  .badge-failed    { background:#fee2e2; color:#991b1b; }
+  .badge-success   { background:#dcfce7; color:#166534; }
+  .table-card { background:#fff; border-radius:12px; border:1px solid #e2e8f0; overflow:hidden; }
+  .table-card table { margin:0; }
+  .table-card thead th { background:#f8fafc; color:#475569; font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; border-bottom:2px solid #e2e8f0; }
+  .btn-primary { background:#2563eb; border-color:#2563eb; }
+  .btn-primary:hover { background:#1d4ed8; border-color:#1d4ed8; }
+  .page-header { margin-bottom:24px; }
+  .page-header h1 { font-size:1.4rem; font-weight:700; color:#1e293b; margin:0; }
+  .page-header p { color:#64748b; margin:4px 0 0; font-size:.9rem; }
+</style>
+</head>
+<body>
+
+{% if session.user_id %}
+<!-- Sidebar -->
+<div class="sidebar">
+  <div class="brand"><i class="bi bi-geo-alt-fill text-primary me-2"></i>Lead Dashboard</div>
+  <nav class="mt-2">
+    {% if session.user_role == 'admin' %}
+    <div class="nav-section">Admin</div>
+    <a href="{{ url_for('admin_dashboard') }}" class="nav-link {% if request.endpoint=='admin_dashboard' %}active{% endif %}">
+      <i class="bi bi-speedometer2"></i> Dashboard
+    </a>
+    <a href="{{ url_for('admin_leads') }}" class="nav-link {% if request.endpoint=='admin_leads' %}active{% endif %}">
+      <i class="bi bi-people-fill"></i> Leads
+    </a>
+    <a href="{{ url_for('admin_groups') }}" class="nav-link {% if request.endpoint in ['admin_groups','admin_group_detail'] %}active{% endif %}">
+      <i class="bi bi-collection-fill"></i> Groups
+    </a>
+    <a href="{{ url_for('admin_users') }}" class="nav-link {% if request.endpoint=='admin_users' %}active{% endif %}">
+      <i class="bi bi-person-fill-gear"></i> Users
+    </a>
+    <a href="{{ url_for('admin_scraper') }}" class="nav-link {% if request.endpoint=='admin_scraper' %}active{% endif %}">
+      <i class="bi bi-play-circle-fill"></i> Scraper
+    </a>
+    {% else %}
+    <div class="nav-section">My Work</div>
+    <a href="{{ url_for('member_leads') }}" class="nav-link {% if request.endpoint=='member_leads' %}active{% endif %}">
+      <i class="bi bi-list-task"></i> My Leads
+    </a>
+    {% endif %}
+  </nav>
+</div>
+
+<!-- Topbar -->
+<div class="topbar">
+  <div class="text-muted small">{% block breadcrumb %}{% endblock %}</div>
+  <div class="d-flex align-items-center gap-3">
+    <span class="small fw-semibold text-dark">{{ session.user_name }}</span>
+    <a href="{{ url_for('logout') }}" class="btn btn-sm btn-outline-secondary">Logout</a>
+  </div>
+</div>
+{% endif %}
+
+<!-- Main content -->
+<div class="{% if session.user_id %}main-content{% else %}container-fluid d-flex align-items-center justify-content-center{% endif %}" style="{% if not session.user_id %}min-height:100vh;{% endif %}">
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      <div class="mb-3">
+        {% for category, message in messages %}
+          {% if category == 'link' %}
+            <div class="alert alert-secondary py-2">
+              <i class="bi bi-link-45deg"></i>
+              <code class="ms-2 user-select-all">{{ message }}</code>
+            </div>
+          {% else %}
+            <div class="alert alert-{{ 'danger' if category=='danger' else 'success' if category=='success' else 'info' if category=='info' else 'warning' }} alert-dismissible py-2 fade show">
+              {{ message }}
+              <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endwith %}
+  {% block content %}{% endblock %}
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

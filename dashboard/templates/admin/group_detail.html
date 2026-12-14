@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+{% block title %}{{ team.name }}{% endblock %}
+{% block breadcrumb %}<a href="{{ url_for('admin_groups') }}">Groups</a> / {{ team.name }}{% endblock %}
+{% block content %}
+<div class="page-header d-flex justify-content-between align-items-start">
+  <div>
+    <h1>{{ team.name }}</h1>
+    <p>{{ team.description or 'No description' }}</p>
+  </div>
+  <a href="{{ url_for('admin_leads') }}?assigned=0" class="btn btn-primary btn-sm">
+    <i class="bi bi-plus me-1"></i>Assign More Leads
+  </a>
+</div>
+
+<!-- Stats -->
+<div class="row g-3 mb-4">
+  {% for label, val, color in [
+      ('Total Leads', stats.total, 'primary'),
+      ('New', stats.new_count, 'secondary'),
+      ('Contacted', stats.contacted_count, 'info'),
+      ('Discussing', stats.discussing_count, 'warning'),
+      ('Failed', stats.failed_count, 'danger'),
+      ('Success', stats.success_count, 'success')
+  ] %}
+  <div class="col-sm-4 col-lg-2">
+    <div class="stat-card text-center">
+      <div class="value text-{{ color }}">{{ val }}</div>
+      <div class="label">{{ label }}</div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+<!-- Members + invite -->
+<div class="row g-4">
+  <div class="col-md-4">
+    <div class="card border-0 shadow-sm">
+      <div class="card-body">
+        <h6 class="fw-bold mb-3"><i class="bi bi-people me-2"></i>Members ({{ members|length }})</h6>
+        {% for m in members %}
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center"
+               style="width:34px;height:34px;font-size:.85rem;flex-shrink:0;">
+            {{ (m.name or m.email)[0]|upper }}
+          </div>
+          <div>
+            <div class="small fw-semibold">{{ m.name or '—' }}</div>
+            <div class="text-muted" style="font-size:.75rem;">{{ m.email }}</div>
+          </div>
+        </div>
+        {% else %}
+        <p class="text-muted small">No members yet.</p>
+        {% endfor %}
+
+        <hr>
+        <h6 class="fw-semibold small mb-2"><i class="bi bi-envelope me-1"></i>Invite Member</h6>
+        <form method="POST" action="{{ url_for('admin_invite_to_group', team_id=team.id) }}">
+          <div class="input-group input-group-sm">
+            <input type="email" name="email" class="form-control" placeholder="email@gmail.com" required>
+            <button class="btn btn-primary">Send</button>
+          </div>
+        </form>
+        <div class="form-text">They'll receive an invite link to create an account.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-8">
+    <div class="table-card">
+      <div class="p-3 border-bottom">
+        <h6 class="fw-bold mb-0"><i class="bi bi-list-task me-2"></i>Assigned Leads ({{ leads|length }})</h6>
+      </div>
+      <table class="table table-hover table-sm mb-0">
+        <thead>
+          <tr>
+            <th>Business</th>
+            <th>Phone</th>
+            <th>Email</th>
+            <th>City</th>
+            <th>Status</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for l in leads %}
+          <tr>
+            <td class="small fw-semibold">{{ l.business_name[:40] }}</td>
+            <td class="small">{{ l.phone or '—' }}</td>
+            <td class="small">{{ l.email[:25] if l.email else '—' }}</td>
+            <td class="small text-muted">{{ l.city }}, {{ l.state }}</td>
+            <td>
+              <span class="badge badge-{{ l.status or 'new' }}">{{ l.status or 'new' }}</span>
+            </td>
+            <td class="small text-muted">{{ (l.notes or '')[:30] }}</td>
+          </tr>
+          {% else %}
+          <tr><td colspan="6" class="text-center text-muted py-4">No leads assigned yet.</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+{% endblock %}
